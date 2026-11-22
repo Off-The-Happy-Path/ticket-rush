@@ -12,6 +12,7 @@ The system under test is a concert-ticketing API: tickets go on sale at 10:00 an
 | [`api-tests-playwright/`](api-tests-playwright/) | The video 3 test with Playwright (TypeScript) |
 | [`api-test-framework/`](api-test-framework/) | The video 6 API test framework (Java, TestNG, REST Assured): env config, helpers, invariants |
 | [`retry-storm/`](retry-storm/) | The video 7 retry-storm harness: 100 fans with a retry-on-timeout client (Python, httpx) |
+| [`p95-percentiles/`](p95-percentiles/) | The video 8 percentile demo: four Locust workers log every request, then the average of their p95s is compared with the true pooled p95 (Python, Locust) |
 | [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush |
 
 ```bash
@@ -29,6 +30,7 @@ Each video links to a git tag (`v01-locust`, `v02-...`) with the exact code show
 | Five Load-Testing Mistakes That Give You Fake-Good Results | [`v05-mistakes`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v05-mistakes) |
 | The API Test Framework I'd Build From Scratch Today | [`v06-api-test-framework`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v06-api-test-framework) |
 | A Timeout Isn't a Failure. Your Retries Think It Is. | [`v07-retry-storm`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v07-retry-storm) |
+| What Your p95 Chart Isn't Telling You | [`v08-p95-percentiles`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v08-p95-percentiles) |
 
 Everything here is fictional: the concerts, venues and traffic numbers.
 

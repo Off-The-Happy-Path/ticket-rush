@@ -1,0 +1,13 @@
+run: results/control   requests: 19314   transport failures excluded: 0
+worker  profile        n      p50      p95      p99
+w1      mixed       4834      4.6    183.4    201.5
+w2      mixed       4843      4.6    119.2    199.1
+w3      mixed       4854      4.4    124.5    200.8
+w4      mixed       4783      4.3    105.9    198.6
+naive average of worker p95s :    133.2 ms
+count-weighted avg of p95s   :    133.3 ms
+true pooled p95              :    129.9 ms
+gap naive - true             :     +3.4 ms (+2.6%)
+pooled p50 / p95 / p99       : 4.5 / 129.9 / 200.1 ms
+server-side handler p95      :     67.0 ms  (n=19314, client p95 129.9)
+Locust own aggregated p50/p95/p99: 4 / 130 / 200 ms (requests 19314)
