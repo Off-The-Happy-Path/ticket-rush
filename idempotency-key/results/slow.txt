@@ -1,0 +1,34 @@
+== slow server (PAYMENT_LATENCY_MS=2500), client timeout 1.0 s, 20 fans, build=naive
+  http_calls: 62
+  calls_by_outcome: {'201': 22, 'timeout': 22, '409': 18}
+  client_timeouts: 22
+  in_progress_answers: 0
+  replayed_responses: 2
+  fans_confirmed: 2
+  fans_told_failed: 18
+  orders_confirmed: 20
+  duplicate_orders_same_key: 0
+  timeline of fan-000 (pay step):
+    12:08:46.878 pay res_fe6d89420bd1 attempt 1: TIMEOUT after 1051 ms (ReadTimeout)
+    12:08:46.878 pay res_fe6d89420bd1 backing off 0.589 s (timeout)
+    12:08:48.358 pay res_fe6d89420bd1 attempt 2: HTTP 409 in 893 ms
+    12:08:48.358 GAVE UP: pay answered 409
+
+== slow server (PAYMENT_LATENCY_MS=2500), client timeout 1.0 s, 20 fans, build=correct
+  http_calls: 80
+  calls_by_outcome: {'201': 40, 'timeout': 20, '409': 20}
+  client_timeouts: 20
+  in_progress_answers: 20
+  replayed_responses: 20
+  fans_confirmed: 20
+  fans_told_failed: 0
+  orders_confirmed: 20
+  duplicate_orders_same_key: 0
+  timeline of fan-000 (pay step):
+    12:08:52.426 pay res_dc66711c2f2c attempt 1: TIMEOUT after 1013 ms (ReadTimeout)
+    12:08:52.426 pay res_dc66711c2f2c backing off 0.589 s (timeout)
+    12:08:53.022 pay res_dc66711c2f2c attempt 2: HTTP 409 in 11 ms (in progress)
+    12:08:53.022 pay res_dc66711c2f2c backing off 1.053 s (in progress)
+    12:08:54.080 pay res_dc66711c2f2c attempt 3: HTTP 201 in 10 ms (replayed)
+    12:08:54.080 CONFIRMED order ord_99fefc12409f for seat A-1
+

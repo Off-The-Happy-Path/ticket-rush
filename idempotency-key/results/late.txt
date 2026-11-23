@@ -1,0 +1,5 @@
+== retry AFTER the key expired (IDEMP_TTL_SECONDS=1), build=correct
+pay, key k-late-1:            HTTP 201  {"id": "ord_14ab388a3a48", "seat_id": "A-1"}
+same key, 2 s later (expired): HTTP 409  {"error": "reservation_already_ordered"}
+report: {'orders_by_idempotency_key': {'k-late-1': 1}, 'duplicate_orders_same_key': 0} orders_confirmed: 1
+

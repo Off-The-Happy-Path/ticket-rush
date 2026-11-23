@@ -13,6 +13,7 @@ The system under test is a concert-ticketing API: tickets go on sale at 10:00 an
 | [`api-test-framework/`](api-test-framework/) | The video 6 API test framework (Java, TestNG, REST Assured): env config, helpers, invariants |
 | [`retry-storm/`](retry-storm/) | The video 7 retry-storm harness: 100 fans with a retry-on-timeout client (Python, httpx) |
 | [`p95-percentiles/`](p95-percentiles/) | The video 8 percentile demo: four Locust workers log every request, then the average of their p95s is compared with the true pooled p95 (Python, Locust) |
+| [`idempotency-key/`](idempotency-key/) | The video 9 idempotency-key demo: the retry-storm fans with a key, then same key with another payload, same key at the same time, keys that never expire (Python, httpx) |
 | [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush |
 
 ```bash

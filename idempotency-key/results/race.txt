@@ -1,0 +1,26 @@
+== 10 concurrent requests, ONE key, orders, build=naive
+  all 10 sent at once, done in 798 ms. Answers: {'409 reservation_already_ordered': 9, '201 created': 1}
+  distinct ids in 201 answers: 1
+  report: {'orders_by_idempotency_key': {'k-race-1': 1}, 'duplicate_orders_same_key': 0}  event 3 orders_confirmed: 1
+== 10 concurrent requests, ONE key, reservations, seat lock on, build=naive
+  all 10 sent at once, done in 767 ms. Answers: {'201 created': 1, '409 seat_not_available': 9}
+  distinct ids in 201 answers: 1
+  report: {'reservations_by_idempotency_key': {'k-race-1': 1}, 'duplicate_reservations_same_key': 0}  event 3 orders_confirmed: 0
+== 10 concurrent requests, ONE key, reservations, OVERSELL_BUG=true, build=naive
+  all 10 sent at once, done in 775 ms. Answers: {'201 created': 10}
+  distinct ids in 201 answers: 10
+  report: {'reservations_by_idempotency_key': {'k-race-1': 10}, 'duplicate_reservations_same_key': 9}  event 3 orders_confirmed: 0
+
+== 10 concurrent requests, ONE key, orders, build=correct
+  all 10 sent at once, done in 749 ms. Answers: {'409 idempotency_in_progress': 9, '201 created': 1}
+  distinct ids in 201 answers: 1
+  report: {'orders_by_idempotency_key': {'k-race-1': 1}, 'duplicate_orders_same_key': 0}  event 3 orders_confirmed: 1
+== 10 concurrent requests, ONE key, reservations, seat lock on, build=correct
+  all 10 sent at once, done in 740 ms. Answers: {'409 idempotency_in_progress': 9, '201 created': 1}
+  distinct ids in 201 answers: 1
+  report: {'reservations_by_idempotency_key': {'k-race-1': 1}, 'duplicate_reservations_same_key': 0}  event 3 orders_confirmed: 0
+== 10 concurrent requests, ONE key, reservations, OVERSELL_BUG=true, build=correct
+  all 10 sent at once, done in 731 ms. Answers: {'201 created': 1, '409 idempotency_in_progress': 9}
+  distinct ids in 201 answers: 1
+  report: {'reservations_by_idempotency_key': {'k-race-1': 1}, 'duplicate_reservations_same_key': 0}  event 3 orders_confirmed: 0
+

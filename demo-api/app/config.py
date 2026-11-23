@@ -17,6 +17,9 @@ class Settings:
     drop_response_after_commit_pct: int  # 0-100: % of successful POST /reservations and /orders whose response is never sent
     drop_seed: int            # makes the dropped requests reproducible
     drop_hold_seconds: float  # how long a dropped response is held before the server gives up
+    idemp_no_lock: bool       # True = idempotency keys: look up, do the work, then store (no atomic claim)
+    idemp_no_fingerprint: bool  # True = a reused key replays the first answer even if the request differs
+    idemp_ttl_seconds: int    # how long a stored key lives; 0 = never expires
 
 
 def load_settings() -> Settings:
@@ -29,6 +32,9 @@ def load_settings() -> Settings:
         drop_response_after_commit_pct=max(0, min(100, int(os.getenv("DROP_RESPONSE_AFTER_COMMIT_PCT", "0")))),
         drop_seed=int(os.getenv("DROP_SEED", "0")),
         drop_hold_seconds=float(os.getenv("DROP_HOLD_SECONDS", "5")),
+        idemp_no_lock=_flag("IDEMP_NO_LOCK"),
+        idemp_no_fingerprint=_flag("IDEMP_NO_FINGERPRINT"),
+        idemp_ttl_seconds=max(0, int(os.getenv("IDEMP_TTL_SECONDS", "0"))),
     )
 
 

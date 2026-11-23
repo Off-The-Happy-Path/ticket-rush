@@ -1,0 +1,16 @@
+== same key, different payload, build=naive
+reserve A-4, key k-mismatch-1: HTTP 201  {"id": "res_92d46dee8b9b", "seat_id": "A-4"}
+reserve B-9, same key:         HTTP 201  {"id": "res_92d46dee8b9b", "seat_id": "A-4"}
+seat status on the server: A-4 = held  B-9 = available
+pay reservation C-1, key k-mismatch-2: HTTP 201  {"id": "ord_1e53d4f0e3bb", "seat_id": "C-1"}
+pay reservation C-2, same key:         HTTP 201  {"id": "ord_1e53d4f0e3bb", "seat_id": "C-1"}
+seat status on the server: C-1 = sold  C-2 = held
+
+== same key, different payload, build=correct
+reserve A-4, key k-mismatch-1: HTTP 201  {"id": "res_99286877a973", "seat_id": "A-4"}
+reserve B-9, same key:         HTTP 422  {"error": "idempotency_key_reused"}
+seat status on the server: A-4 = held  B-9 = available
+pay reservation C-1, key k-mismatch-2: HTTP 201  {"id": "ord_0552c3e695ad", "seat_id": "C-1"}
+pay reservation C-2, same key:         HTTP 422  {"error": "idempotency_key_reused"}
+seat status on the server: C-1 = sold  C-2 = held
+

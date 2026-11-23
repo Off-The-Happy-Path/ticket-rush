@@ -1,0 +1,50 @@
+{
+ "file": "keyed-naive.json",
+ "fans": 100,
+ "http_calls": 265,
+ "calls_by_outcome": {
+  "201": 198,
+  "timeout": 67
+ },
+ "client_timeouts": 67,
+ "replayed_responses": 58,
+ "in_progress_answers": 0,
+ "fans_confirmed": 99,
+ "fans_told_failed": 1,
+ "told_failed_but_server_committed": 1,
+ "responses_dropped_server": 67,
+ "orders_confirmed": 99,
+ "seats_unavailable_on_server": 100,
+ "duplicate_sales_same_seat": 0,
+ "retried_duplicates": 0,
+ "fans_with_duplicate_holds": 0,
+ "fans_with_duplicate_orders": 0,
+ "duplicate_orders_same_key": 0,
+ "duplicate_reservations_same_key": 0,
+ "idempotency_keys_stored": 199
+}
+{
+ "file": "keyed-correct.json",
+ "fans": 100,
+ "http_calls": 265,
+ "calls_by_outcome": {
+  "201": 198,
+  "timeout": 67
+ },
+ "client_timeouts": 67,
+ "replayed_responses": 58,
+ "in_progress_answers": 0,
+ "fans_confirmed": 99,
+ "fans_told_failed": 1,
+ "told_failed_but_server_committed": 1,
+ "responses_dropped_server": 67,
+ "orders_confirmed": 99,
+ "seats_unavailable_on_server": 100,
+ "duplicate_sales_same_seat": 0,
+ "retried_duplicates": 0,
+ "fans_with_duplicate_holds": 0,
+ "fans_with_duplicate_orders": 0,
+ "duplicate_orders_same_key": 0,
+ "duplicate_reservations_same_key": 0,
+ "idempotency_keys_stored": 199
+}

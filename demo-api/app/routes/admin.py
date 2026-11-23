@@ -7,6 +7,7 @@ from fastapi import APIRouter
 from app.models import EventReport, OversoldSeat, Report, ResetRequest, ResetResult
 from app.clock import now
 from app.faults import fault_log
+from app.idempotency import idem_store
 from app.seed import load_seed
 from app.storage import store
 
@@ -18,6 +19,7 @@ async def reset(request: ResetRequest | None = None) -> ResetResult:
     opens_in = request.sale_opens_in_seconds if request else 0
     events, seats = await load_seed(opens_in)
     fault_log.reset()
+    idem_store.reset()
     return ResetResult(events=len(events), seats=len(seats), sale_opens_at=events[0].on_sale_at)
 
 
@@ -56,7 +58,15 @@ async def report() -> Report:
             fans_with_duplicate_holds=sum(1 for n in reservations_by_fan.values() if n > 1),
             fans_with_duplicate_orders=sum(1 for n in orders_by_fan.values() if n > 1),
         ))
+    idem_store.purge_expired()
+    orders_by_key = {k: len(v) for (path, k), v in idem_store.created.items() if path == "/orders"}
+    reservations_by_key = {k: len(v) for (path, k), v in idem_store.created.items() if path == "/reservations"}
     return Report(
+        orders_by_idempotency_key=orders_by_key,
+        duplicate_orders_same_key=sum(n - 1 for n in orders_by_key.values()),
+        reservations_by_idempotency_key=reservations_by_key,
+        duplicate_reservations_same_key=sum(n - 1 for n in reservations_by_key.values()),
+        idempotency_keys_stored=len(idem_store.records),
         events=event_reports,
         duplicate_sales_total=sum(r.duplicate_sales for r in event_reports),
         retried_duplicates_total=sum(r.retried_duplicates for r in event_reports),

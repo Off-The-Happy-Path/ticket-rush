@@ -1,0 +1,16 @@
+== happy path, build=naive
+reserve #1 HTTP 201  {"id": "res_e2078120456b", "seat_id": "A-1"}
+reserve #2 HTTP 201  {"id": "res_e2078120456b", "seat_id": "A-1"}  replayed: true
+pay #1     HTTP 201  {"id": "ord_2b8ce26163da", "seat_id": "A-1"}
+pay #2     HTTP 201  {"id": "ord_2b8ce26163da", "seat_id": "A-1"}  replayed: true
+same body twice: True
+report: {'orders_by_idempotency_key': {'k-happy-2': 1}, 'duplicate_orders_same_key': 0, 'idempotency_keys_stored': 2} orders_confirmed: 1
+
+== happy path, build=correct
+reserve #1 HTTP 201  {"id": "res_821e92666755", "seat_id": "A-1"}
+reserve #2 HTTP 201  {"id": "res_821e92666755", "seat_id": "A-1"}  replayed: true
+pay #1     HTTP 201  {"id": "ord_7e5d9de506f2", "seat_id": "A-1"}
+pay #2     HTTP 201  {"id": "ord_7e5d9de506f2", "seat_id": "A-1"}  replayed: true
+same body twice: True
+report: {'orders_by_idempotency_key': {'k-happy-2': 1}, 'duplicate_orders_same_key': 0, 'idempotency_keys_stored': 2} orders_confirmed: 1
+

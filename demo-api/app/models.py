@@ -138,3 +138,9 @@ class Report(BaseModel):
     retried_duplicates_total: int = 0
     responses_dropped_after_commit: int = 0     # only non-zero when DROP_RESPONSE_AFTER_COMMIT_PCT > 0
     dropped_responses: list[dict] = []          # every write that committed but never answered
+    # Idempotency-Key counters (only requests that sent the header are counted)
+    orders_by_idempotency_key: dict[str, int] = {}          # key -> orders actually created
+    duplicate_orders_same_key: int = 0                      # orders beyond the first, per key
+    reservations_by_idempotency_key: dict[str, int] = {}    # key -> reservations actually created
+    duplicate_reservations_same_key: int = 0
+    idempotency_keys_stored: int = 0                        # keys the server still remembers

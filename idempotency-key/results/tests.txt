@@ -1,0 +1,20 @@
+== test_contract.py against the naive build
+.FF                                                                      [100%]
+================================== FAILURES ===================================
+E   assert 201 == 422
+     +  where 201 = <Response [201 Created]>.status_code
+D:\OffTheHappyPath-team\demos\E-009\test_contract.py:42: assert 201 == 422
+E   AssertionError: assert {'reservation...eady_ordered'} <= {'idempotency_in_progress'}
+      
+      Extra items in the left set:
+      'reservation_already_ordered'
+D:\OffTheHappyPath-team\demos\E-009\test_contract.py:47: AssertionError: assert {'reservation...eady_ordered'} <= {'idempotency_in_progress'}
+=========================== short test summary info ===========================
+FAILED test_contract.py::test_same_key_different_payload_is_rejected - assert...
+FAILED test_contract.py::test_same_key_at_the_same_time - AssertionError: ass...
+2 failed, 1 passed in 2.74s
+
+== test_contract.py against the correct build
+...                                                                      [100%]
+3 passed in 2.73s
+

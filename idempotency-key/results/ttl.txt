@@ -1,0 +1,8 @@
+== 100 requests, one new key each, build=naive
+  keys stored right after the run: 100 (IDEMP_TTL_SECONDS=0)
+  keys stored 11 s later:          100
+
+== 100 requests, one new key each, build=correct
+  keys stored right after the run: 100 (IDEMP_TTL_SECONDS=10)
+  keys stored 11 s later:          0
+
