@@ -1,0 +1,7003 @@
+{
+ "args": {
+  "base": "http://127.0.0.1:8000",
+  "fans": 100,
+  "timeout": 1.0,
+  "seed": 42,
+  "id_per_attempt": true,
+  "out": "D:\\OffTheHappyPath-team\\demos\\E-009\\results\\idperattempt-correct.json"
+ },
+ "attempts": 3,
+ "base_delay_s": 0.5,
+ "fans": [
+  {
+   "id": "fan-000",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 110,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1443,
+     "backoff_s": 0.589
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 14,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_a8e47cc91bc8"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-001",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 123,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 212,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_3c9b67802a1d"
+   ],
+   "order_seen": "ord_991dad0fdcc7"
+  },
+  {
+   "id": "fan-002",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 124,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 269,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_9ec7ca4ed768"
+   ],
+   "order_seen": "ord_63a1ee9445d3"
+  },
+  {
+   "id": "fan-003",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1079,
+     "backoff_s": 0.587
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 23,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 84,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 263,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_e326409a056a"
+   ],
+   "order_seen": "ord_75cf66c0484c"
+  },
+  {
+   "id": "fan-004",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 138,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 222,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_97c521169166"
+   ],
+   "order_seen": "ord_00aa68bc0b98"
+  },
+  {
+   "id": "fan-005",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 145,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 289,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8848e15cc715"
+   ],
+   "order_seen": "ord_510ed3739a34"
+  },
+  {
+   "id": "fan-006",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1093,
+     "backoff_s": 0.562
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 21,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 92,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 266,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_d24c364a147d"
+   ],
+   "order_seen": "ord_f2e6f124089a"
+  },
+  {
+   "id": "fan-007",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 143,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 818,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_375349213cd3"
+   ],
+   "order_seen": "ord_41989963280b"
+  },
+  {
+   "id": "fan-008",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 141,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 278,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_c10785408c6d"
+   ],
+   "order_seen": "ord_73218242c58a"
+  },
+  {
+   "id": "fan-009",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 139,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 248,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_2c8cac89c686"
+   ],
+   "order_seen": "ord_1031a0decab4"
+  },
+  {
+   "id": "fan-010",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 141,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 292,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_26b10eee2c97"
+   ],
+   "order_seen": "ord_a8688b188a36"
+  },
+  {
+   "id": "fan-011",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 155,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 262,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_3a03241d1cb2"
+   ],
+   "order_seen": "ord_c0fdf471b9bc"
+  },
+  {
+   "id": "fan-012",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1120,
+     "backoff_s": 0.526
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 16,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 95,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 220,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_4b2d944263a6"
+   ],
+   "order_seen": "ord_6abbea70496a"
+  },
+  {
+   "id": "fan-013",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 162,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 443,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_1ae43b1f27e6"
+   ],
+   "order_seen": "ord_5220ea9a9eb7"
+  },
+  {
+   "id": "fan-014",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1120,
+     "backoff_s": 0.592
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 32,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 59,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1008,
+     "backoff_s": 0.511
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 9,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_eaecc2b420d2"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-015",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 160,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 348,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_879660988c77"
+   ],
+   "order_seen": "ord_15b70558f4fa"
+  },
+  {
+   "id": "fan-016",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 153,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1581,
+     "backoff_s": 0.507
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_79e06229f8d0"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-017",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 151,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 324,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_11e8a6c77e18"
+   ],
+   "order_seen": "ord_4da116f25355"
+  },
+  {
+   "id": "fan-018",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 157,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 226,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_ce546b337c23"
+   ],
+   "order_seen": "ord_531db2cca970"
+  },
+  {
+   "id": "fan-019",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1119,
+     "backoff_s": 0.522
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 22,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 86,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1082,
+     "backoff_s": 0.589
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 6,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8eec56913346"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-020",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 176,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1093,
+     "backoff_s": 0.588
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 18,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_ae7fbca41312"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-021",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 174,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 689,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_137393327163"
+   ],
+   "order_seen": "ord_da752354aa99"
+  },
+  {
+   "id": "fan-022",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 171,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1558,
+     "backoff_s": 0.581
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 16,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_f8c05836519e"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-023",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 172,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1583,
+     "backoff_s": 0.542
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 85,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_ed921b4bf30c"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-024",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1116,
+     "backoff_s": 0.585
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 65,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 80,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1010,
+     "backoff_s": 0.538
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 7,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_1e5652fc8cba"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-025",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 190,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 532,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_39176c39616b"
+   ],
+   "order_seen": "ord_3d1d61702cee"
+  },
+  {
+   "id": "fan-026",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 187,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 282,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_6a21248e1d9c"
+   ],
+   "order_seen": "ord_15ae91b4cbf6"
+  },
+  {
+   "id": "fan-027",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 177,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 796,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_a40742437dad"
+   ],
+   "order_seen": "ord_dde34a54b408"
+  },
+  {
+   "id": "fan-028",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 189,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 447,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_41ca254cd7c1"
+   ],
+   "order_seen": "ord_18642cd7f94d"
+  },
+  {
+   "id": "fan-029",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 180,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 761,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_7afa0906ceb7"
+   ],
+   "order_seen": "ord_972f0cce72f1"
+  },
+  {
+   "id": "fan-030",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 184,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 792,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_bb3c27b7255d"
+   ],
+   "order_seen": "ord_d65ccf318fda"
+  },
+  {
+   "id": "fan-031",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 200,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1530,
+     "backoff_s": 0.571
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 44,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_6acfac86f8fc"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-032",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 198,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 773,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_23d11e16d40b"
+   ],
+   "order_seen": "ord_3bba6ff49310"
+  },
+  {
+   "id": "fan-033",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 606,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1021,
+     "backoff_s": 0.564
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_82d7e4876e03"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-034",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 206,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 349,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_f807465c09d6"
+   ],
+   "order_seen": "ord_421404acaab0"
+  },
+  {
+   "id": "fan-035",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 175,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 657,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_b8ffce22c0f3"
+   ],
+   "order_seen": "ord_e27f28827711"
+  },
+  {
+   "id": "fan-036",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 222,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1424,
+     "backoff_s": 0.58
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 10,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_d33d6168b958"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-037",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1498,
+     "backoff_s": 0.537
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 9,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 72,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 202,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_be192790bf69"
+   ],
+   "order_seen": "ord_42528b9d2369"
+  },
+  {
+   "id": "fan-038",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1150,
+     "backoff_s": 0.568
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 48,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1015,
+     "backoff_s": 0.519
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 9,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 56,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 202,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8f7a532834c1"
+   ],
+   "order_seen": "ord_85e1feb49a43"
+  },
+  {
+   "id": "fan-039",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 219,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 722,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_7b8103501c6f"
+   ],
+   "order_seen": "ord_9d3c6ed9d0e3"
+  },
+  {
+   "id": "fan-040",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 819,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 251,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_a25ad99290c2"
+   ],
+   "order_seen": "ord_1ddebaf0f0b9"
+  },
+  {
+   "id": "fan-041",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1725,
+     "backoff_s": 0.559
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 33,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1002,
+     "backoff_s": 0.523
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 12,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 56,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 214,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_c2b5de188e2b"
+   ],
+   "order_seen": "ord_642341d4dcda"
+  },
+  {
+   "id": "fan-042",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1149,
+     "backoff_s": 0.588
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 30,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 64,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 188,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_dba55d73c458"
+   ],
+   "order_seen": "ord_3990a1704cdb"
+  },
+  {
+   "id": "fan-043",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1251,
+     "backoff_s": 0.555
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 15,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 54,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1034,
+     "backoff_s": 0.522
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 6,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_51543a427df5"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-044",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 531,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 408,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_83ee90ddcd7a"
+   ],
+   "order_seen": "ord_b5815fa3e157"
+  },
+  {
+   "id": "fan-045",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1769,
+     "backoff_s": 0.513
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 26,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1009,
+     "backoff_s": 0.536
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 14,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 53,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1025,
+     "backoff_s": 0.543
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 3,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_e1d1d1943e34"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-046",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 757,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1011,
+     "backoff_s": 0.547
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 20,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_267fe80ee7d4"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-047",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 618,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1021,
+     "backoff_s": 0.55
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_850b7b8dc561"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-048",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 678,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 257,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_076f3cd30081"
+   ],
+   "order_seen": "ord_f79729a7f0ec"
+  },
+  {
+   "id": "fan-049",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1191,
+     "backoff_s": 0.552
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 80,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 50,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1033,
+     "backoff_s": 0.591
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 5,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_36789741ca16"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-050",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1783,
+     "backoff_s": 0.568
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 24,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1012,
+     "backoff_s": 0.532
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 67,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 203,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_5da008112d7c"
+   ],
+   "order_seen": "ord_1f9cc46b0283"
+  },
+  {
+   "id": "fan-051",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1456,
+     "backoff_s": 0.56
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 8,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1019,
+     "backoff_s": 0.536
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 23,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 72,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 209,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_f23077d19432"
+   ],
+   "order_seen": "ord_b06b22878f1c"
+  },
+  {
+   "id": "fan-052",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1192,
+     "backoff_s": 0.566
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 39,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 66,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 230,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_b8a29b6462ac"
+   ],
+   "order_seen": "ord_eb2509ae2e50"
+  },
+  {
+   "id": "fan-053",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 801,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 258,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_2de2186ba7e6"
+   ],
+   "order_seen": "ord_6e7a11369b43"
+  },
+  {
+   "id": "fan-054",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 546,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 415,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_98aad81f5d97"
+   ],
+   "order_seen": "ord_485259677e21"
+  },
+  {
+   "id": "fan-055",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 755,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 264,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_c63949a89160"
+   ],
+   "order_seen": "ord_cd9bbedb4ac8"
+  },
+  {
+   "id": "fan-056",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 451,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1162,
+     "backoff_s": 0.597
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_15481c6e6d47"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-057",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 784,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 278,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_22d15b576e7c"
+   ],
+   "order_seen": "ord_8fa1c6557f20"
+  },
+  {
+   "id": "fan-058",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 793,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1075,
+     "backoff_s": 0.52
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 10,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_682c8dd62b54"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-059",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1238,
+     "backoff_s": 0.5
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 54,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 56,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 226,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_030209ef4e9a"
+   ],
+   "order_seen": "ord_3ad0561c24bd"
+  },
+  {
+   "id": "fan-060",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 789,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 265,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_6a213432d6c1"
+   ],
+   "order_seen": "ord_47323234ddf6"
+  },
+  {
+   "id": "fan-061",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 806,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1037,
+     "backoff_s": 0.563
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_9d7d0080e810"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-062",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 374,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1333,
+     "backoff_s": 0.595
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 68,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_e4e9d3864fab"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-063",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1776,
+     "backoff_s": 0.531
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 53,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 70,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 216,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_064020245638"
+   ],
+   "order_seen": "ord_773c7d1ca148"
+  },
+  {
+   "id": "fan-064",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 614,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1015,
+     "backoff_s": 0.508
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 3,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_9543f1719fec"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-065",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 353,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1047,
+     "backoff_s": 0.521
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 4,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_25fcfdd12788"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-066",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 769,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 284,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_23069b8b5a77"
+   ],
+   "order_seen": "ord_9b124f60910f"
+  },
+  {
+   "id": "fan-067",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 353,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 601,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_cf7afff5e0d6"
+   ],
+   "order_seen": "ord_b00a67d8a4ec"
+  },
+  {
+   "id": "fan-068",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 749,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1036,
+     "backoff_s": 0.52
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 47,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_01301411a331"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-069",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 771,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 241,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_4b115d140b9d"
+   ],
+   "order_seen": "ord_7c8cbb50b82e"
+  },
+  {
+   "id": "fan-070",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 313,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 222,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_a7291bd5fe2b"
+   ],
+   "order_seen": "ord_bc1a9b830165"
+  },
+  {
+   "id": "fan-071",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1397,
+     "backoff_s": 0.556
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 3,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 48,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1023,
+     "backoff_s": 0.544
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 22,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_0e210741c2c8"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-072",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 771,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1065,
+     "backoff_s": 0.528
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 19,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_4d63d08348e5"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-073",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 489,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 286,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_d95d789f8036"
+   ],
+   "order_seen": "ord_13d175d326b2"
+  },
+  {
+   "id": "fan-074",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 715,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 233,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_51a09bb3437f"
+   ],
+   "order_seen": "ord_7768adcc7527"
+  },
+  {
+   "id": "fan-075",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 471,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 447,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_d111d58805ec"
+   ],
+   "order_seen": "ord_2c94b8e6777c"
+  },
+  {
+   "id": "fan-076",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 706,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 217,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_ca599bd08d34"
+   ],
+   "order_seen": "ord_436ff7d59483"
+  },
+  {
+   "id": "fan-077",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 785,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1050,
+     "backoff_s": 0.582
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 7,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8a0e1a1e0db4"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-078",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 619,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 293,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_ee74e02ba162"
+   ],
+   "order_seen": "ord_0b29a0f9491b"
+  },
+  {
+   "id": "fan-079",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 510,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 398,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_f53075bf8020"
+   ],
+   "order_seen": "ord_733027590970"
+  },
+  {
+   "id": "fan-080",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1723,
+     "backoff_s": 0.537
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 18,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 58,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 225,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8fec62a127a1"
+   ],
+   "order_seen": "ord_3b9bebf2158b"
+  },
+  {
+   "id": "fan-081",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 365,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 281,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_1a00e8b0d3e4"
+   ],
+   "order_seen": "ord_a143cbc5c42a"
+  },
+  {
+   "id": "fan-082",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 589,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1016,
+     "backoff_s": 0.509
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 12,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_68a1a9a28387"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-083",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 379,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 528,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_957bfe9de664"
+   ],
+   "order_seen": "ord_692f6d06eb53"
+  },
+  {
+   "id": "fan-084",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 641,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 328,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_5486e3ba1182"
+   ],
+   "order_seen": "ord_670d5b192d51"
+  },
+  {
+   "id": "fan-085",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 465,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1044,
+     "backoff_s": 0.544
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 5,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_476fcb23d6a4"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-086",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 766,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 277,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_b4292656448f"
+   ],
+   "order_seen": "ord_8eb4bd0d0cd9"
+  },
+  {
+   "id": "fan-087",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1594,
+     "backoff_s": 0.584
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 12,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 41,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 198,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_c2848e8e330e"
+   ],
+   "order_seen": "ord_1a852471e842"
+  },
+  {
+   "id": "fan-088",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 400,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 413,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_be63454287ec"
+   ],
+   "order_seen": "ord_0f36c1143782"
+  },
+  {
+   "id": "fan-089",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 762,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 273,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_6b4c5e4f1a13"
+   ],
+   "order_seen": "ord_b82401e20da9"
+  },
+  {
+   "id": "fan-090",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 773,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 263,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_7760f355d02a"
+   ],
+   "order_seen": "ord_b5f80883bf14"
+  },
+  {
+   "id": "fan-091",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 810,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1040,
+     "backoff_s": 0.562
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 4,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_5b6f208ac6ea"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-092",
+   "outcome": "confirmed",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 755,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 284,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_72233cc0f627"
+   ],
+   "order_seen": "ord_0b3153d28bc0"
+  },
+  {
+   "id": "fan-093",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 431,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1299,
+     "backoff_s": 0.597
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 29,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_8cbf0d588f2a"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-094",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 733,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1116,
+     "backoff_s": 0.535
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 12,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_53a06ca5f03c"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-095",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1508,
+     "backoff_s": 0.597
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 11,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 68,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1024,
+     "backoff_s": 0.574
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 12,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_6e9f537c9e22"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-096",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1469,
+     "backoff_s": 0.528
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 7,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 73,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1027,
+     "backoff_s": 0.542
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 3,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_bd0433813c2d"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-097",
+   "outcome": "gave_up_reserve",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1754,
+     "backoff_s": 0.51
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 84,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1004,
+     "backoff_s": 0.528
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 10,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1021,
+     "backoff_s": 0.508
+    },
+    {
+     "path": "/reservations",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 3,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [],
+   "order_seen": null
+  },
+  {
+   "id": "fan-098",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 457,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1254,
+     "backoff_s": 0.553
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 70,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_b7aad8b213d3"
+   ],
+   "order_seen": null
+  },
+  {
+   "id": "fan-099",
+   "outcome": "gave_up_pay",
+   "calls": [
+    {
+     "path": "/reservations",
+     "attempt": 1,
+     "outcome": 201,
+     "ms": 726,
+     "replayed": false,
+     "in_progress": false
+    },
+    {
+     "path": "/orders",
+     "attempt": 1,
+     "outcome": "timeout",
+     "ms": 1028,
+     "backoff_s": 0.547
+    },
+    {
+     "path": "/orders",
+     "attempt": 2,
+     "outcome": 409,
+     "ms": 43,
+     "replayed": false,
+     "in_progress": false
+    }
+   ],
+   "reservations_seen": [
+    "res_4aa3550aac1a"
+   ],
+   "order_seen": null
+  }
+ ],
+ "timeline": [
+  {
+   "at": "2026-11-23T12:09:55.487+00:00",
+   "fan": "fan-000",
+   "src": "client",
+   "text": "reserve A-1 attempt 1: HTTP 201 in 110 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.501+00:00",
+   "fan": "fan-001",
+   "src": "client",
+   "text": "reserve A-2 attempt 1: HTTP 201 in 123 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.502+00:00",
+   "fan": "fan-002",
+   "src": "client",
+   "text": "reserve A-3 attempt 1: HTTP 201 in 124 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.517+00:00",
+   "fan": "fan-004",
+   "src": "client",
+   "text": "reserve A-5 attempt 1: HTTP 201 in 138 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.521+00:00",
+   "fan": "fan-009",
+   "src": "client",
+   "text": "reserve A-10 attempt 1: HTTP 201 in 139 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.522+00:00",
+   "fan": "fan-008",
+   "src": "client",
+   "text": "reserve A-9 attempt 1: HTTP 201 in 141 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.523+00:00",
+   "fan": "fan-010",
+   "src": "client",
+   "text": "reserve A-11 attempt 1: HTTP 201 in 141 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.524+00:00",
+   "fan": "fan-007",
+   "src": "client",
+   "text": "reserve A-8 attempt 1: HTTP 201 in 143 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.525+00:00",
+   "fan": "fan-005",
+   "src": "client",
+   "text": "reserve A-6 attempt 1: HTTP 201 in 145 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.537+00:00",
+   "fan": "fan-017",
+   "src": "client",
+   "text": "reserve A-18 attempt 1: HTTP 201 in 151 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.538+00:00",
+   "fan": "fan-011",
+   "src": "client",
+   "text": "reserve A-12 attempt 1: HTTP 201 in 155 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.539+00:00",
+   "fan": "fan-016",
+   "src": "client",
+   "text": "reserve A-17 attempt 1: HTTP 201 in 153 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.544+00:00",
+   "fan": "fan-018",
+   "src": "client",
+   "text": "reserve A-19 attempt 1: HTTP 201 in 157 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.545+00:00",
+   "fan": "fan-015",
+   "src": "client",
+   "text": "reserve A-16 attempt 1: HTTP 201 in 160 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.546+00:00",
+   "fan": "fan-013",
+   "src": "client",
+   "text": "reserve A-14 attempt 1: HTTP 201 in 162 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.561+00:00",
+   "fan": "fan-022",
+   "src": "client",
+   "text": "reserve A-23 attempt 1: HTTP 201 in 171 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.562+00:00",
+   "fan": "fan-023",
+   "src": "client",
+   "text": "reserve A-24 attempt 1: HTTP 201 in 172 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.563+00:00",
+   "fan": "fan-021",
+   "src": "client",
+   "text": "reserve A-22 attempt 1: HTTP 201 in 174 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.564+00:00",
+   "fan": "fan-020",
+   "src": "client",
+   "text": "reserve A-21 attempt 1: HTTP 201 in 176 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.569+00:00",
+   "fan": "fan-027",
+   "src": "client",
+   "text": "reserve A-28 attempt 1: HTTP 201 in 177 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.572+00:00",
+   "fan": "fan-035",
+   "src": "client",
+   "text": "reserve A-36 attempt 1: HTTP 201 in 175 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.573+00:00",
+   "fan": "fan-029",
+   "src": "client",
+   "text": "reserve A-30 attempt 1: HTTP 201 in 180 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.578+00:00",
+   "fan": "fan-030",
+   "src": "client",
+   "text": "reserve A-31 attempt 1: HTTP 201 in 184 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.579+00:00",
+   "fan": "fan-026",
+   "src": "client",
+   "text": "reserve A-27 attempt 1: HTTP 201 in 187 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.580+00:00",
+   "fan": "fan-025",
+   "src": "client",
+   "text": "reserve A-26 attempt 1: HTTP 201 in 190 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.582+00:00",
+   "fan": "fan-028",
+   "src": "client",
+   "text": "reserve A-29 attempt 1: HTTP 201 in 189 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.593+00:00",
+   "fan": "fan-032",
+   "src": "client",
+   "text": "reserve A-33 attempt 1: HTTP 201 in 198 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.595+00:00",
+   "fan": "fan-031",
+   "src": "client",
+   "text": "reserve A-32 attempt 1: HTTP 201 in 200 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.603+00:00",
+   "fan": "fan-034",
+   "src": "client",
+   "text": "reserve A-35 attempt 1: HTTP 201 in 206 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.619+00:00",
+   "fan": "fan-039",
+   "src": "client",
+   "text": "reserve A-40 attempt 1: HTTP 201 in 219 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.620+00:00",
+   "fan": "fan-036",
+   "src": "client",
+   "text": "reserve A-37 attempt 1: HTTP 201 in 222 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.713+00:00",
+   "fan": "fan-001",
+   "src": "client",
+   "text": "pay res_3c9b67802a1d attempt 1: HTTP 201 in 212 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.713+00:00",
+   "fan": "fan-001",
+   "src": "client",
+   "text": "CONFIRMED order ord_991dad0fdcc7 for seat A-2"
+  },
+  {
+   "at": "2026-11-23T12:09:55.731+00:00",
+   "fan": "fan-070",
+   "src": "client",
+   "text": "reserve B-21 attempt 1: HTTP 201 in 313 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.738+00:00",
+   "fan": "fan-004",
+   "src": "client",
+   "text": "pay res_97c521169166 attempt 1: HTTP 201 in 222 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.738+00:00",
+   "fan": "fan-004",
+   "src": "client",
+   "text": "CONFIRMED order ord_00aa68bc0b98 for seat A-5"
+  },
+  {
+   "at": "2026-11-23T12:09:55.767+00:00",
+   "fan": "fan-065",
+   "src": "client",
+   "text": "reserve B-16 attempt 1: HTTP 201 in 353 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.767+00:00",
+   "fan": "fan-067",
+   "src": "client",
+   "text": "reserve B-18 attempt 1: HTTP 201 in 353 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.769+00:00",
+   "fan": "fan-009",
+   "src": "client",
+   "text": "pay res_2c8cac89c686 attempt 1: HTTP 201 in 248 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.769+00:00",
+   "fan": "fan-009",
+   "src": "client",
+   "text": "CONFIRMED order ord_1031a0decab4 for seat A-10"
+  },
+  {
+   "at": "2026-11-23T12:09:55.769+00:00",
+   "fan": "fan-018",
+   "src": "client",
+   "text": "pay res_ce546b337c23 attempt 1: HTTP 201 in 226 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.769+00:00",
+   "fan": "fan-018",
+   "src": "client",
+   "text": "CONFIRMED order ord_531db2cca970 for seat A-19"
+  },
+  {
+   "at": "2026-11-23T12:09:55.770+00:00",
+   "fan": "fan-002",
+   "src": "client",
+   "text": "pay res_9ec7ca4ed768 attempt 1: HTTP 201 in 269 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.770+00:00",
+   "fan": "fan-002",
+   "src": "client",
+   "text": "CONFIRMED order ord_63a1ee9445d3 for seat A-3"
+  },
+  {
+   "at": "2026-11-23T12:09:55.786+00:00",
+   "fan": "fan-062",
+   "src": "client",
+   "text": "reserve B-13 attempt 1: HTTP 201 in 374 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.787+00:00",
+   "fan": "fan-081",
+   "src": "client",
+   "text": "reserve B-32 attempt 1: HTTP 201 in 365 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.799+00:00",
+   "fan": "fan-008",
+   "src": "client",
+   "text": "pay res_c10785408c6d attempt 1: HTTP 201 in 278 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.799+00:00",
+   "fan": "fan-008",
+   "src": "client",
+   "text": "CONFIRMED order ord_73218242c58a for seat A-9"
+  },
+  {
+   "at": "2026-11-23T12:09:55.800+00:00",
+   "fan": "fan-011",
+   "src": "client",
+   "text": "pay res_3a03241d1cb2 attempt 1: HTTP 201 in 262 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.800+00:00",
+   "fan": "fan-011",
+   "src": "client",
+   "text": "CONFIRMED order ord_c0fdf471b9bc for seat A-12"
+  },
+  {
+   "at": "2026-11-23T12:09:55.803+00:00",
+   "fan": "fan-083",
+   "src": "client",
+   "text": "reserve B-34 attempt 1: HTTP 201 in 379 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.814+00:00",
+   "fan": "fan-005",
+   "src": "client",
+   "text": "pay res_8848e15cc715 attempt 1: HTTP 201 in 289 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.814+00:00",
+   "fan": "fan-005",
+   "src": "client",
+   "text": "CONFIRMED order ord_510ed3739a34 for seat A-6"
+  },
+  {
+   "at": "2026-11-23T12:09:55.814+00:00",
+   "fan": "fan-010",
+   "src": "client",
+   "text": "pay res_26b10eee2c97 attempt 1: HTTP 201 in 292 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.814+00:00",
+   "fan": "fan-010",
+   "src": "client",
+   "text": "CONFIRMED order ord_a8688b188a36 for seat A-11"
+  },
+  {
+   "at": "2026-11-23T12:09:55.828+00:00",
+   "fan": "fan-088",
+   "src": "client",
+   "text": "reserve B-39 attempt 1: HTTP 201 in 400 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.859+00:00",
+   "fan": "fan-056",
+   "src": "client",
+   "text": "reserve B-7 attempt 1: HTTP 201 in 451 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.861+00:00",
+   "fan": "fan-017",
+   "src": "client",
+   "text": "pay res_11e8a6c77e18 attempt 1: HTTP 201 in 324 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.861+00:00",
+   "fan": "fan-017",
+   "src": "client",
+   "text": "CONFIRMED order ord_4da116f25355 for seat A-18"
+  },
+  {
+   "at": "2026-11-23T12:09:55.861+00:00",
+   "fan": "fan-026",
+   "src": "client",
+   "text": "pay res_6a21248e1d9c attempt 1: HTTP 201 in 282 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.861+00:00",
+   "fan": "fan-026",
+   "src": "client",
+   "text": "CONFIRMED order ord_15ae91b4cbf6 for seat A-27"
+  },
+  {
+   "at": "2026-11-23T12:09:55.861+00:00",
+   "fan": "fan-093",
+   "src": "client",
+   "text": "reserve B-44 attempt 1: HTTP 201 in 431 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.890+00:00",
+   "fan": "fan-085",
+   "src": "client",
+   "text": "reserve B-36 attempt 1: HTTP 201 in 465 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.891+00:00",
+   "fan": "fan-075",
+   "src": "client",
+   "text": "reserve B-26 attempt 1: HTTP 201 in 471 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.892+00:00",
+   "fan": "fan-098",
+   "src": "client",
+   "text": "reserve B-49 attempt 1: HTTP 201 in 457 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.894+00:00",
+   "fan": "fan-015",
+   "src": "client",
+   "text": "pay res_879660988c77 attempt 1: HTTP 201 in 348 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.894+00:00",
+   "fan": "fan-015",
+   "src": "client",
+   "text": "CONFIRMED order ord_15b70558f4fa for seat A-16"
+  },
+  {
+   "at": "2026-11-23T12:09:55.908+00:00",
+   "fan": "fan-073",
+   "src": "client",
+   "text": "reserve B-24 attempt 1: HTTP 201 in 489 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.931+00:00",
+   "fan": "fan-079",
+   "src": "client",
+   "text": "reserve B-30 attempt 1: HTTP 201 in 510 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.933+00:00",
+   "fan": "fan-044",
+   "src": "client",
+   "text": "reserve A-45 attempt 1: HTTP 201 in 531 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.952+00:00",
+   "fan": "fan-034",
+   "src": "client",
+   "text": "pay res_f807465c09d6 attempt 1: HTTP 201 in 349 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.952+00:00",
+   "fan": "fan-034",
+   "src": "client",
+   "text": "CONFIRMED order ord_421404acaab0 for seat A-35"
+  },
+  {
+   "at": "2026-11-23T12:09:55.952+00:00",
+   "fan": "fan-070",
+   "src": "client",
+   "text": "pay res_a7291bd5fe2b attempt 1: HTTP 201 in 222 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.952+00:00",
+   "fan": "fan-070",
+   "src": "client",
+   "text": "CONFIRMED order ord_bc1a9b830165 for seat B-21"
+  },
+  {
+   "at": "2026-11-23T12:09:55.953+00:00",
+   "fan": "fan-054",
+   "src": "client",
+   "text": "reserve B-5 attempt 1: HTTP 201 in 546 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.988+00:00",
+   "fan": "fan-013",
+   "src": "client",
+   "text": "pay res_1ae43b1f27e6 attempt 1: HTTP 201 in 443 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:55.988+00:00",
+   "fan": "fan-013",
+   "src": "client",
+   "text": "CONFIRMED order ord_5220ea9a9eb7 for seat A-14"
+  },
+  {
+   "at": "2026-11-23T12:09:56.001+00:00",
+   "fan": "fan-033",
+   "src": "client",
+   "text": "reserve A-34 attempt 1: HTTP 201 in 606 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.013+00:00",
+   "fan": "fan-082",
+   "src": "client",
+   "text": "reserve B-33 attempt 1: HTTP 201 in 589 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.022+00:00",
+   "fan": "fan-047",
+   "src": "client",
+   "text": "reserve A-48 attempt 1: HTTP 201 in 618 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.027+00:00",
+   "fan": "fan-064",
+   "src": "client",
+   "text": "reserve B-15 attempt 1: HTTP 201 in 614 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.028+00:00",
+   "fan": "fan-028",
+   "src": "client",
+   "text": "pay res_41ca254cd7c1 attempt 1: HTTP 201 in 447 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.028+00:00",
+   "fan": "fan-028",
+   "src": "client",
+   "text": "CONFIRMED order ord_18642cd7f94d for seat A-29"
+  },
+  {
+   "at": "2026-11-23T12:09:56.041+00:00",
+   "fan": "fan-078",
+   "src": "client",
+   "text": "reserve B-29 attempt 1: HTTP 201 in 619 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.066+00:00",
+   "fan": "fan-084",
+   "src": "client",
+   "text": "reserve B-35 attempt 1: HTTP 201 in 641 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.069+00:00",
+   "fan": "fan-081",
+   "src": "client",
+   "text": "pay res_1a00e8b0d3e4 attempt 1: HTTP 201 in 281 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.069+00:00",
+   "fan": "fan-081",
+   "src": "client",
+   "text": "CONFIRMED order ord_a143cbc5c42a for seat B-32"
+  },
+  {
+   "at": "2026-11-23T12:09:56.083+00:00",
+   "fan": "fan-048",
+   "src": "client",
+   "text": "reserve A-49 attempt 1: HTTP 201 in 678 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.112+00:00",
+   "fan": "fan-025",
+   "src": "client",
+   "text": "pay res_39176c39616b attempt 1: HTTP 201 in 532 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.112+00:00",
+   "fan": "fan-025",
+   "src": "client",
+   "text": "CONFIRMED order ord_3d1d61702cee for seat A-26"
+  },
+  {
+   "at": "2026-11-23T12:09:56.126+00:00",
+   "fan": "fan-076",
+   "src": "client",
+   "text": "reserve B-27 attempt 1: HTTP 201 in 706 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.135+00:00",
+   "fan": "fan-074",
+   "src": "client",
+   "text": "reserve B-25 attempt 1: HTTP 201 in 715 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.160+00:00",
+   "fan": "fan-046",
+   "src": "client",
+   "text": "reserve A-47 attempt 1: HTTP 201 in 757 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.161+00:00",
+   "fan": "fan-099",
+   "src": "client",
+   "text": "reserve B-50 attempt 1: HTTP 201 in 726 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.163+00:00",
+   "fan": "fan-055",
+   "src": "client",
+   "text": "reserve B-6 attempt 1: HTTP 201 in 755 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.164+00:00",
+   "fan": "fan-094",
+   "src": "client",
+   "text": "reserve B-45 attempt 1: HTTP 201 in 733 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.165+00:00",
+   "fan": "fan-068",
+   "src": "client",
+   "text": "reserve B-19 attempt 1: HTTP 201 in 749 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.183+00:00",
+   "fan": "fan-066",
+   "src": "client",
+   "text": "reserve B-17 attempt 1: HTTP 201 in 769 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.184+00:00",
+   "fan": "fan-092",
+   "src": "client",
+   "text": "reserve B-43 attempt 1: HTTP 201 in 755 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.187+00:00",
+   "fan": "fan-069",
+   "src": "client",
+   "text": "reserve B-20 attempt 1: HTTP 201 in 771 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.189+00:00",
+   "fan": "fan-072",
+   "src": "client",
+   "text": "reserve B-23 attempt 1: HTTP 201 in 771 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.190+00:00",
+   "fan": "fan-089",
+   "src": "client",
+   "text": "reserve B-40 attempt 1: HTTP 201 in 762 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.191+00:00",
+   "fan": "fan-086",
+   "src": "client",
+   "text": "reserve B-37 attempt 1: HTTP 201 in 766 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.193+00:00",
+   "fan": "fan-057",
+   "src": "client",
+   "text": "reserve B-8 attempt 1: HTTP 201 in 784 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.194+00:00",
+   "fan": "fan-073",
+   "src": "client",
+   "text": "pay res_d95d789f8036 attempt 1: HTTP 201 in 286 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.194+00:00",
+   "fan": "fan-073",
+   "src": "client",
+   "text": "CONFIRMED order ord_13d175d326b2 for seat B-24"
+  },
+  {
+   "at": "2026-11-23T12:09:56.200+00:00",
+   "fan": "fan-060",
+   "src": "client",
+   "text": "reserve B-11 attempt 1: HTTP 201 in 789 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.202+00:00",
+   "fan": "fan-090",
+   "src": "client",
+   "text": "reserve B-41 attempt 1: HTTP 201 in 773 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.203+00:00",
+   "fan": "fan-058",
+   "src": "client",
+   "text": "reserve B-9 attempt 1: HTTP 201 in 793 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.206+00:00",
+   "fan": "fan-077",
+   "src": "client",
+   "text": "reserve B-28 attempt 1: HTTP 201 in 785 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.209+00:00",
+   "fan": "fan-053",
+   "src": "client",
+   "text": "reserve B-4 attempt 1: HTTP 201 in 801 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.218+00:00",
+   "fan": "fan-061",
+   "src": "client",
+   "text": "reserve B-12 attempt 1: HTTP 201 in 806 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.219+00:00",
+   "fan": "fan-040",
+   "src": "client",
+   "text": "reserve A-41 attempt 1: HTTP 201 in 819 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.229+00:00",
+   "fan": "fan-035",
+   "src": "client",
+   "text": "pay res_b8ffce22c0f3 attempt 1: HTTP 201 in 657 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.229+00:00",
+   "fan": "fan-035",
+   "src": "client",
+   "text": "CONFIRMED order ord_e27f28827711 for seat A-36"
+  },
+  {
+   "at": "2026-11-23T12:09:56.240+00:00",
+   "fan": "fan-091",
+   "src": "client",
+   "text": "reserve B-42 attempt 1: HTTP 201 in 810 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.242+00:00",
+   "fan": "fan-088",
+   "src": "client",
+   "text": "pay res_be63454287ec attempt 1: HTTP 201 in 413 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.242+00:00",
+   "fan": "fan-088",
+   "src": "client",
+   "text": "CONFIRMED order ord_0f36c1143782 for seat B-39"
+  },
+  {
+   "at": "2026-11-23T12:09:56.252+00:00",
+   "fan": "fan-021",
+   "src": "client",
+   "text": "pay res_137393327163 attempt 1: HTTP 201 in 689 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.252+00:00",
+   "fan": "fan-021",
+   "src": "client",
+   "text": "CONFIRMED order ord_da752354aa99 for seat A-22"
+  },
+  {
+   "at": "2026-11-23T12:09:56.330+00:00",
+   "fan": "fan-079",
+   "src": "client",
+   "text": "pay res_f53075bf8020 attempt 1: HTTP 201 in 398 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.330+00:00",
+   "fan": "fan-079",
+   "src": "client",
+   "text": "CONFIRMED order ord_733027590970 for seat B-30"
+  },
+  {
+   "at": "2026-11-23T12:09:56.331+00:00",
+   "fan": "fan-083",
+   "src": "client",
+   "text": "pay res_957bfe9de664 attempt 1: HTTP 201 in 528 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.331+00:00",
+   "fan": "fan-083",
+   "src": "client",
+   "text": "CONFIRMED order ord_692f6d06eb53 for seat B-34"
+  },
+  {
+   "at": "2026-11-23T12:09:56.334+00:00",
+   "fan": "fan-078",
+   "src": "client",
+   "text": "pay res_ee74e02ba162 attempt 1: HTTP 201 in 293 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.334+00:00",
+   "fan": "fan-078",
+   "src": "client",
+   "text": "CONFIRMED order ord_0b29a0f9491b for seat B-29"
+  },
+  {
+   "at": "2026-11-23T12:09:56.335+00:00",
+   "fan": "fan-029",
+   "src": "client",
+   "text": "pay res_7afa0906ceb7 attempt 1: HTTP 201 in 761 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.335+00:00",
+   "fan": "fan-029",
+   "src": "client",
+   "text": "CONFIRMED order ord_972f0cce72f1 for seat A-30"
+  },
+  {
+   "at": "2026-11-23T12:09:56.338+00:00",
+   "fan": "fan-075",
+   "src": "client",
+   "text": "pay res_d111d58805ec attempt 1: HTTP 201 in 447 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.338+00:00",
+   "fan": "fan-075",
+   "src": "client",
+   "text": "CONFIRMED order ord_2c94b8e6777c for seat B-26"
+  },
+  {
+   "at": "2026-11-23T12:09:56.340+00:00",
+   "fan": "fan-048",
+   "src": "client",
+   "text": "pay res_076f3cd30081 attempt 1: HTTP 201 in 257 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.340+00:00",
+   "fan": "fan-048",
+   "src": "client",
+   "text": "CONFIRMED order ord_f79729a7f0ec for seat A-49"
+  },
+  {
+   "at": "2026-11-23T12:09:56.341+00:00",
+   "fan": "fan-039",
+   "src": "client",
+   "text": "pay res_7b8103501c6f attempt 1: HTTP 201 in 722 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.341+00:00",
+   "fan": "fan-039",
+   "src": "client",
+   "text": "CONFIRMED order ord_9d3c6ed9d0e3 for seat A-40"
+  },
+  {
+   "at": "2026-11-23T12:09:56.342+00:00",
+   "fan": "fan-044",
+   "src": "client",
+   "text": "pay res_83ee90ddcd7a attempt 1: HTTP 201 in 408 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.342+00:00",
+   "fan": "fan-044",
+   "src": "client",
+   "text": "CONFIRMED order ord_b5815fa3e157 for seat A-45"
+  },
+  {
+   "at": "2026-11-23T12:09:56.342+00:00",
+   "fan": "fan-007",
+   "src": "client",
+   "text": "pay res_375349213cd3 attempt 1: HTTP 201 in 818 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.342+00:00",
+   "fan": "fan-007",
+   "src": "client",
+   "text": "CONFIRMED order ord_41989963280b for seat A-8"
+  },
+  {
+   "at": "2026-11-23T12:09:56.344+00:00",
+   "fan": "fan-076",
+   "src": "client",
+   "text": "pay res_ca599bd08d34 attempt 1: HTTP 201 in 217 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.344+00:00",
+   "fan": "fan-076",
+   "src": "client",
+   "text": "CONFIRMED order ord_436ff7d59483 for seat B-27"
+  },
+  {
+   "at": "2026-11-23T12:09:56.364+00:00",
+   "fan": "fan-027",
+   "src": "client",
+   "text": "pay res_a40742437dad attempt 1: HTTP 201 in 796 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.364+00:00",
+   "fan": "fan-027",
+   "src": "client",
+   "text": "CONFIRMED order ord_dde34a54b408 for seat A-28"
+  },
+  {
+   "at": "2026-11-23T12:09:56.365+00:00",
+   "fan": "fan-032",
+   "src": "client",
+   "text": "pay res_23d11e16d40b attempt 1: HTTP 201 in 773 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.365+00:00",
+   "fan": "fan-032",
+   "src": "client",
+   "text": "CONFIRMED order ord_3bba6ff49310 for seat A-33"
+  },
+  {
+   "at": "2026-11-23T12:09:56.367+00:00",
+   "fan": "fan-074",
+   "src": "client",
+   "text": "pay res_51a09bb3437f attempt 1: HTTP 201 in 233 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.367+00:00",
+   "fan": "fan-074",
+   "src": "client",
+   "text": "CONFIRMED order ord_7768adcc7527 for seat B-25"
+  },
+  {
+   "at": "2026-11-23T12:09:56.368+00:00",
+   "fan": "fan-054",
+   "src": "client",
+   "text": "pay res_98aad81f5d97 attempt 1: HTTP 201 in 415 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.368+00:00",
+   "fan": "fan-054",
+   "src": "client",
+   "text": "CONFIRMED order ord_485259677e21 for seat B-5"
+  },
+  {
+   "at": "2026-11-23T12:09:56.368+00:00",
+   "fan": "fan-067",
+   "src": "client",
+   "text": "pay res_cf7afff5e0d6 attempt 1: HTTP 201 in 601 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.368+00:00",
+   "fan": "fan-067",
+   "src": "client",
+   "text": "CONFIRMED order ord_b00a67d8a4ec for seat B-18"
+  },
+  {
+   "at": "2026-11-23T12:09:56.370+00:00",
+   "fan": "fan-030",
+   "src": "client",
+   "text": "pay res_bb3c27b7255d attempt 1: HTTP 201 in 792 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.370+00:00",
+   "fan": "fan-030",
+   "src": "client",
+   "text": "CONFIRMED order ord_d65ccf318fda for seat A-31"
+  },
+  {
+   "at": "2026-11-23T12:09:56.394+00:00",
+   "fan": "fan-084",
+   "src": "client",
+   "text": "pay res_5486e3ba1182 attempt 1: HTTP 201 in 328 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.394+00:00",
+   "fan": "fan-084",
+   "src": "client",
+   "text": "CONFIRMED order ord_670d5b192d51 for seat B-35"
+  },
+  {
+   "at": "2026-11-23T12:09:56.427+00:00",
+   "fan": "fan-055",
+   "src": "client",
+   "text": "pay res_c63949a89160 attempt 1: HTTP 201 in 264 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.427+00:00",
+   "fan": "fan-055",
+   "src": "client",
+   "text": "CONFIRMED order ord_cd9bbedb4ac8 for seat B-6"
+  },
+  {
+   "at": "2026-11-23T12:09:56.428+00:00",
+   "fan": "fan-069",
+   "src": "client",
+   "text": "pay res_4b115d140b9d attempt 1: HTTP 201 in 241 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.428+00:00",
+   "fan": "fan-069",
+   "src": "client",
+   "text": "CONFIRMED order ord_7c8cbb50b82e for seat B-20"
+  },
+  {
+   "at": "2026-11-23T12:09:56.457+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "reserve A-4 attempt 1: TIMEOUT after 1079 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.457+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "reserve A-4 backing off 0.587 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.464+00:00",
+   "fan": "fan-089",
+   "src": "client",
+   "text": "pay res_6b4c5e4f1a13 attempt 1: HTTP 201 in 273 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.464+00:00",
+   "fan": "fan-089",
+   "src": "client",
+   "text": "CONFIRMED order ord_b82401e20da9 for seat B-40"
+  },
+  {
+   "at": "2026-11-23T12:09:56.465+00:00",
+   "fan": "fan-090",
+   "src": "client",
+   "text": "pay res_7760f355d02a attempt 1: HTTP 201 in 263 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.465+00:00",
+   "fan": "fan-090",
+   "src": "client",
+   "text": "CONFIRMED order ord_b5f80883bf14 for seat B-41"
+  },
+  {
+   "at": "2026-11-23T12:09:56.465+00:00",
+   "fan": "fan-060",
+   "src": "client",
+   "text": "pay res_6a213432d6c1 attempt 1: HTTP 201 in 265 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.465+00:00",
+   "fan": "fan-060",
+   "src": "client",
+   "text": "CONFIRMED order ord_47323234ddf6 for seat B-11"
+  },
+  {
+   "at": "2026-11-23T12:09:56.467+00:00",
+   "fan": "fan-053",
+   "src": "client",
+   "text": "pay res_2de2186ba7e6 attempt 1: HTTP 201 in 258 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.467+00:00",
+   "fan": "fan-053",
+   "src": "client",
+   "text": "CONFIRMED order ord_6e7a11369b43 for seat B-4"
+  },
+  {
+   "at": "2026-11-23T12:09:56.467+00:00",
+   "fan": "fan-066",
+   "src": "client",
+   "text": "pay res_23069b8b5a77 attempt 1: HTTP 201 in 284 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.468+00:00",
+   "fan": "fan-066",
+   "src": "client",
+   "text": "CONFIRMED order ord_9b124f60910f for seat B-17"
+  },
+  {
+   "at": "2026-11-23T12:09:56.469+00:00",
+   "fan": "fan-092",
+   "src": "client",
+   "text": "pay res_72233cc0f627 attempt 1: HTTP 201 in 284 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.469+00:00",
+   "fan": "fan-092",
+   "src": "client",
+   "text": "CONFIRMED order ord_0b3153d28bc0 for seat B-43"
+  },
+  {
+   "at": "2026-11-23T12:09:56.469+00:00",
+   "fan": "fan-086",
+   "src": "client",
+   "text": "pay res_b4292656448f attempt 1: HTTP 201 in 277 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.469+00:00",
+   "fan": "fan-086",
+   "src": "client",
+   "text": "CONFIRMED order ord_8eb4bd0d0cd9 for seat B-37"
+  },
+  {
+   "at": "2026-11-23T12:09:56.470+00:00",
+   "fan": "fan-040",
+   "src": "client",
+   "text": "pay res_a25ad99290c2 attempt 1: HTTP 201 in 251 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.470+00:00",
+   "fan": "fan-040",
+   "src": "client",
+   "text": "CONFIRMED order ord_1ddebaf0f0b9 for seat A-41"
+  },
+  {
+   "at": "2026-11-23T12:09:56.472+00:00",
+   "fan": "fan-057",
+   "src": "client",
+   "text": "pay res_22d15b576e7c attempt 1: HTTP 201 in 278 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:56.472+00:00",
+   "fan": "fan-057",
+   "src": "client",
+   "text": "CONFIRMED order ord_8fa1c6557f20 for seat B-8"
+  },
+  {
+   "at": "2026-11-23T12:09:56.473+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "reserve A-7 attempt 1: TIMEOUT after 1093 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.473+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "reserve A-7 backing off 0.562 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.504+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "reserve A-13 attempt 1: TIMEOUT after 1120 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.504+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "reserve A-13 backing off 0.526 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.505+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "reserve A-15 attempt 1: TIMEOUT after 1120 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.505+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "reserve A-15 backing off 0.592 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.506+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "reserve A-25 attempt 1: TIMEOUT after 1116 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.506+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "reserve A-25 backing off 0.585 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.507+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "reserve A-20 attempt 1: TIMEOUT after 1119 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.507+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "reserve A-20 backing off 0.522 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.549+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve A-39 attempt 1: TIMEOUT after 1150 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.549+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve A-39 backing off 0.568 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.549+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "reserve A-43 attempt 1: TIMEOUT after 1149 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.549+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "reserve A-43 backing off 0.588 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.596+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "reserve A-50 attempt 1: TIMEOUT after 1191 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.596+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "reserve A-50 backing off 0.552 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.598+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "reserve B-3 attempt 1: TIMEOUT after 1192 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.598+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "reserve B-3 backing off 0.566 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.649+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "reserve B-10 attempt 1: TIMEOUT after 1238 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.649+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "reserve B-10 backing off 0.500 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.653+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "reserve A-44 attempt 1: TIMEOUT after 1251 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.653+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "reserve A-44 backing off 0.555 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.657+00:00",
+   "fan": "fan-020",
+   "src": "client",
+   "text": "pay res_ae7fbca41312 attempt 1: TIMEOUT after 1093 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.657+00:00",
+   "fan": "fan-020",
+   "src": "client",
+   "text": "pay res_ae7fbca41312 backing off 0.588 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.814+00:00",
+   "fan": "fan-065",
+   "src": "client",
+   "text": "pay res_25fcfdd12788 attempt 1: TIMEOUT after 1047 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.814+00:00",
+   "fan": "fan-065",
+   "src": "client",
+   "text": "pay res_25fcfdd12788 backing off 0.521 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.815+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "reserve B-22 attempt 1: TIMEOUT after 1397 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.815+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "reserve B-22 backing off 0.556 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.863+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve B-2 attempt 1: TIMEOUT after 1456 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.863+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve B-2 backing off 0.560 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.896+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "reserve A-38 attempt 1: TIMEOUT after 1498 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.896+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "reserve A-38 backing off 0.537 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.902+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "reserve B-47 attempt 1: TIMEOUT after 1469 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.902+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "reserve B-47 backing off 0.528 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.930+00:00",
+   "fan": "fan-000",
+   "src": "client",
+   "text": "pay res_a8e47cc91bc8 attempt 1: TIMEOUT after 1443 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.930+00:00",
+   "fan": "fan-000",
+   "src": "client",
+   "text": "pay res_a8e47cc91bc8 backing off 0.589 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.935+00:00",
+   "fan": "fan-085",
+   "src": "client",
+   "text": "pay res_476fcb23d6a4 attempt 1: TIMEOUT after 1044 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.935+00:00",
+   "fan": "fan-085",
+   "src": "client",
+   "text": "pay res_476fcb23d6a4 backing off 0.544 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.940+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "reserve B-46 attempt 1: TIMEOUT after 1508 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:56.940+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "reserve B-46 backing off 0.597 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.021+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "reserve B-38 attempt 1: TIMEOUT after 1594 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.021+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "reserve B-38 backing off 0.584 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.022+00:00",
+   "fan": "fan-056",
+   "src": "client",
+   "text": "pay res_15481c6e6d47 attempt 1: TIMEOUT after 1162 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.022+00:00",
+   "fan": "fan-056",
+   "src": "client",
+   "text": "pay res_15481c6e6d47 backing off 0.597 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.023+00:00",
+   "fan": "fan-033",
+   "src": "client",
+   "text": "pay res_82d7e4876e03 attempt 1: TIMEOUT after 1021 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.023+00:00",
+   "fan": "fan-033",
+   "src": "client",
+   "text": "pay res_82d7e4876e03 backing off 0.564 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.029+00:00",
+   "fan": "fan-082",
+   "src": "client",
+   "text": "pay res_68a1a9a28387 attempt 1: TIMEOUT after 1016 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.029+00:00",
+   "fan": "fan-082",
+   "src": "client",
+   "text": "pay res_68a1a9a28387 backing off 0.509 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.034+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "reserve A-13 attempt 2: HTTP 409 in 16 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.034+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "seat A-13 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.039+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "reserve A-7 attempt 2: HTTP 409 in 21 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.039+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "seat A-7 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.043+00:00",
+   "fan": "fan-064",
+   "src": "client",
+   "text": "pay res_9543f1719fec attempt 1: TIMEOUT after 1015 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.043+00:00",
+   "fan": "fan-064",
+   "src": "client",
+   "text": "pay res_9543f1719fec backing off 0.508 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.043+00:00",
+   "fan": "fan-047",
+   "src": "client",
+   "text": "pay res_850b7b8dc561 attempt 1: TIMEOUT after 1021 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.044+00:00",
+   "fan": "fan-047",
+   "src": "client",
+   "text": "pay res_850b7b8dc561 backing off 0.550 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.044+00:00",
+   "fan": "fan-036",
+   "src": "client",
+   "text": "pay res_d33d6168b958 attempt 1: TIMEOUT after 1424 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.044+00:00",
+   "fan": "fan-036",
+   "src": "client",
+   "text": "pay res_d33d6168b958 backing off 0.580 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.047+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "reserve A-20 attempt 2: HTTP 409 in 22 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.047+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "seat A-20 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.050+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "reserve A-4 attempt 2: HTTP 409 in 23 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.050+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "seat A-4 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.119+00:00",
+   "fan": "fan-022",
+   "src": "client",
+   "text": "pay res_f8c05836519e attempt 1: TIMEOUT after 1558 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.119+00:00",
+   "fan": "fan-022",
+   "src": "client",
+   "text": "pay res_f8c05836519e backing off 0.581 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.119+00:00",
+   "fan": "fan-062",
+   "src": "client",
+   "text": "pay res_e4e9d3864fab attempt 1: TIMEOUT after 1333 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.119+00:00",
+   "fan": "fan-062",
+   "src": "client",
+   "text": "pay res_e4e9d3864fab backing off 0.595 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.120+00:00",
+   "fan": "fan-016",
+   "src": "client",
+   "text": "pay res_79e06229f8d0 attempt 1: TIMEOUT after 1581 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.120+00:00",
+   "fan": "fan-016",
+   "src": "client",
+   "text": "pay res_79e06229f8d0 backing off 0.507 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.125+00:00",
+   "fan": "fan-031",
+   "src": "client",
+   "text": "pay res_6acfac86f8fc attempt 1: TIMEOUT after 1530 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.125+00:00",
+   "fan": "fan-031",
+   "src": "client",
+   "text": "pay res_6acfac86f8fc backing off 0.571 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.126+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve A-42 attempt 1: TIMEOUT after 1725 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.126+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve A-42 backing off 0.559 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.129+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "reserve C-13 attempt 1: HTTP 201 in 95 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.131+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "reserve C-7 attempt 1: HTTP 201 in 92 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.132+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "reserve C-20 attempt 1: HTTP 201 in 86 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.134+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "reserve C-4 attempt 1: HTTP 201 in 84 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.143+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "reserve A-15 attempt 2: HTTP 409 in 32 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.143+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "seat A-15 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.144+00:00",
+   "fan": "fan-023",
+   "src": "client",
+   "text": "pay res_ed921b4bf30c attempt 1: TIMEOUT after 1583 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.144+00:00",
+   "fan": "fan-023",
+   "src": "client",
+   "text": "pay res_ed921b4bf30c backing off 0.542 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.145+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "reserve B-31 attempt 1: TIMEOUT after 1723 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.145+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "reserve B-31 backing off 0.537 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.145+00:00",
+   "fan": "fan-098",
+   "src": "client",
+   "text": "pay res_b7aad8b213d3 attempt 1: TIMEOUT after 1254 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.145+00:00",
+   "fan": "fan-098",
+   "src": "client",
+   "text": "pay res_b7aad8b213d3 backing off 0.553 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.151+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "reserve A-43 attempt 2: HTTP 409 in 30 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.151+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "seat A-43 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.160+00:00",
+   "fan": "fan-093",
+   "src": "client",
+   "text": "pay res_8cbf0d588f2a attempt 1: TIMEOUT after 1299 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.160+00:00",
+   "fan": "fan-093",
+   "src": "client",
+   "text": "pay res_8cbf0d588f2a backing off 0.597 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.163+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve A-39 attempt 2: HTTP 409 in 48 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.163+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "seat A-39 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.171+00:00",
+   "fan": "fan-046",
+   "src": "client",
+   "text": "pay res_267fe80ee7d4 attempt 1: TIMEOUT after 1011 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.171+00:00",
+   "fan": "fan-046",
+   "src": "client",
+   "text": "pay res_267fe80ee7d4 backing off 0.547 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.172+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve A-46 attempt 1: TIMEOUT after 1769 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.172+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve A-46 backing off 0.513 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.178+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "reserve A-25 attempt 2: HTTP 409 in 65 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.178+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "seat A-25 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.187+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve B-48 attempt 1: TIMEOUT after 1754 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.187+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve B-48 backing off 0.510 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.188+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve B-1 attempt 1: TIMEOUT after 1783 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.188+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve B-1 backing off 0.568 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.189+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "reserve B-14 attempt 1: TIMEOUT after 1776 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.189+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "reserve B-14 backing off 0.531 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.190+00:00",
+   "fan": "fan-099",
+   "src": "client",
+   "text": "pay res_4aa3550aac1a attempt 1: TIMEOUT after 1028 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.190+00:00",
+   "fan": "fan-099",
+   "src": "client",
+   "text": "pay res_4aa3550aac1a backing off 0.547 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.194+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "reserve B-3 attempt 2: HTTP 409 in 39 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.194+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "seat B-3 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.200+00:00",
+   "fan": "fan-068",
+   "src": "client",
+   "text": "pay res_01301411a331 attempt 1: TIMEOUT after 1036 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.200+00:00",
+   "fan": "fan-068",
+   "src": "client",
+   "text": "pay res_01301411a331 backing off 0.520 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.202+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "reserve C-15 attempt 1: HTTP 201 in 59 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.208+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "reserve B-10 attempt 2: HTTP 409 in 54 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.208+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "seat B-10 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.213+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "reserve A-44 attempt 2: HTTP 409 in 15 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.213+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "seat A-44 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.215+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "reserve C-43 attempt 1: HTTP 201 in 64 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.219+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "reserve A-50 attempt 2: HTTP 409 in 80 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.219+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "seat A-50 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-072",
+   "src": "client",
+   "text": "pay res_4d63d08348e5 attempt 1: TIMEOUT after 1065 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-072",
+   "src": "client",
+   "text": "pay res_4d63d08348e5 backing off 0.528 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-061",
+   "src": "client",
+   "text": "pay res_9d7d0080e810 attempt 1: TIMEOUT after 1037 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-061",
+   "src": "client",
+   "text": "pay res_9d7d0080e810 backing off 0.563 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-077",
+   "src": "client",
+   "text": "pay res_8a0e1a1e0db4 attempt 1: TIMEOUT after 1050 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.255+00:00",
+   "fan": "fan-077",
+   "src": "client",
+   "text": "pay res_8a0e1a1e0db4 backing off 0.582 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.258+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "reserve C-25 attempt 1: HTTP 201 in 80 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.260+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "reserve D-3 attempt 1: HTTP 201 in 66 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.264+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "reserve D-10 attempt 1: HTTP 201 in 56 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.267+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "reserve C-44 attempt 1: HTTP 201 in 54 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.268+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "reserve C-50 attempt 1: HTTP 201 in 50 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.270+00:00",
+   "fan": "fan-020",
+   "src": "client",
+   "text": "pay res_ae7fbca41312 attempt 2: HTTP 409 in 18 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.270+00:00",
+   "fan": "fan-020",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.279+00:00",
+   "fan": "fan-058",
+   "src": "client",
+   "text": "pay res_682c8dd62b54 attempt 1: TIMEOUT after 1075 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.279+00:00",
+   "fan": "fan-058",
+   "src": "client",
+   "text": "pay res_682c8dd62b54 backing off 0.520 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.279+00:00",
+   "fan": "fan-091",
+   "src": "client",
+   "text": "pay res_5b6f208ac6ea attempt 1: TIMEOUT after 1040 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.279+00:00",
+   "fan": "fan-091",
+   "src": "client",
+   "text": "pay res_5b6f208ac6ea backing off 0.562 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.280+00:00",
+   "fan": "fan-094",
+   "src": "client",
+   "text": "pay res_53a06ca5f03c attempt 1: TIMEOUT after 1116 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.280+00:00",
+   "fan": "fan-094",
+   "src": "client",
+   "text": "pay res_53a06ca5f03c backing off 0.535 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:57.349+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "pay res_4b2d944263a6 attempt 1: HTTP 201 in 220 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.349+00:00",
+   "fan": "fan-012",
+   "src": "client",
+   "text": "CONFIRMED order ord_6abbea70496a for seat C-13"
+  },
+  {
+   "at": "2026-11-23T12:09:57.350+00:00",
+   "fan": "fan-065",
+   "src": "client",
+   "text": "pay res_25fcfdd12788 attempt 2: HTTP 409 in 4 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.350+00:00",
+   "fan": "fan-065",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.353+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "reserve B-22 attempt 2: HTTP 409 in 3 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.353+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "seat B-22 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.396+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "pay res_d24c364a147d attempt 1: HTTP 201 in 266 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.396+00:00",
+   "fan": "fan-006",
+   "src": "client",
+   "text": "CONFIRMED order ord_f2e6f124089a for seat C-7"
+  },
+  {
+   "at": "2026-11-23T12:09:57.397+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "pay res_e326409a056a attempt 1: HTTP 201 in 263 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.397+00:00",
+   "fan": "fan-003",
+   "src": "client",
+   "text": "CONFIRMED order ord_75cf66c0484c for seat C-4"
+  },
+  {
+   "at": "2026-11-23T12:09:57.401+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "reserve D-22 attempt 1: HTTP 201 in 48 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.403+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "pay res_dba55d73c458 attempt 1: HTTP 201 in 188 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.403+00:00",
+   "fan": "fan-042",
+   "src": "client",
+   "text": "CONFIRMED order ord_3990a1704cdb for seat C-43"
+  },
+  {
+   "at": "2026-11-23T12:09:57.405+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve B-2 attempt 2: HTTP 409 in 8 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.405+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "seat B-2 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.448+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "reserve B-47 attempt 2: HTTP 409 in 7 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.448+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "seat B-47 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.451+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "reserve A-38 attempt 2: HTTP 409 in 9 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.451+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "seat A-38 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.490+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "pay res_b8a29b6462ac attempt 1: HTTP 201 in 230 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.490+00:00",
+   "fan": "fan-052",
+   "src": "client",
+   "text": "CONFIRMED order ord_eb2509ae2e50 for seat D-3"
+  },
+  {
+   "at": "2026-11-23T12:09:57.491+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "pay res_030209ef4e9a attempt 1: HTTP 201 in 226 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.491+00:00",
+   "fan": "fan-059",
+   "src": "client",
+   "text": "CONFIRMED order ord_3ad0561c24bd for seat D-10"
+  },
+  {
+   "at": "2026-11-23T12:09:57.492+00:00",
+   "fan": "fan-085",
+   "src": "client",
+   "text": "pay res_476fcb23d6a4 attempt 2: HTTP 409 in 5 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.492+00:00",
+   "fan": "fan-085",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.521+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "reserve D-47 attempt 1: HTTP 201 in 73 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.523+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "reserve C-38 attempt 1: HTTP 201 in 72 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.532+00:00",
+   "fan": "fan-000",
+   "src": "client",
+   "text": "pay res_a8e47cc91bc8 attempt 2: HTTP 409 in 14 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.532+00:00",
+   "fan": "fan-000",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.536+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "reserve B-46 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.536+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "seat B-46 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.538+00:00",
+   "fan": "fan-082",
+   "src": "client",
+   "text": "pay res_68a1a9a28387 attempt 2: HTTP 409 in 12 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.538+00:00",
+   "fan": "fan-082",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.541+00:00",
+   "fan": "fan-064",
+   "src": "client",
+   "text": "pay res_9543f1719fec attempt 2: HTTP 409 in 3 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.541+00:00",
+   "fan": "fan-064",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.604+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "reserve D-46 attempt 1: HTTP 201 in 68 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.608+00:00",
+   "fan": "fan-033",
+   "src": "client",
+   "text": "pay res_82d7e4876e03 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.608+00:00",
+   "fan": "fan-033",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.610+00:00",
+   "fan": "fan-047",
+   "src": "client",
+   "text": "pay res_850b7b8dc561 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.610+00:00",
+   "fan": "fan-047",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.611+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "reserve B-38 attempt 2: HTTP 409 in 12 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.611+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "seat B-38 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.652+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "reserve D-38 attempt 1: HTTP 201 in 41 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.654+00:00",
+   "fan": "fan-036",
+   "src": "client",
+   "text": "pay res_d33d6168b958 attempt 2: HTTP 409 in 10 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.654+00:00",
+   "fan": "fan-036",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.655+00:00",
+   "fan": "fan-056",
+   "src": "client",
+   "text": "pay res_15481c6e6d47 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.655+00:00",
+   "fan": "fan-056",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.656+00:00",
+   "fan": "fan-016",
+   "src": "client",
+   "text": "pay res_79e06229f8d0 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.657+00:00",
+   "fan": "fan-016",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.708+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "reserve B-31 attempt 2: HTTP 409 in 18 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.708+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "seat B-31 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.712+00:00",
+   "fan": "fan-022",
+   "src": "client",
+   "text": "pay res_f8c05836519e attempt 2: HTTP 409 in 16 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.712+00:00",
+   "fan": "fan-022",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.719+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve A-46 attempt 2: HTTP 409 in 26 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.719+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "seat A-46 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.725+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "pay res_be192790bf69 attempt 1: HTTP 201 in 202 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.725+00:00",
+   "fan": "fan-037",
+   "src": "client",
+   "text": "CONFIRMED order ord_42528b9d2369 for seat C-38"
+  },
+  {
+   "at": "2026-11-23T12:09:57.725+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve A-42 attempt 2: HTTP 409 in 33 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.725+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "seat A-42 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.734+00:00",
+   "fan": "fan-046",
+   "src": "client",
+   "text": "pay res_267fe80ee7d4 attempt 2: HTTP 409 in 20 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.734+00:00",
+   "fan": "fan-046",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.739+00:00",
+   "fan": "fan-031",
+   "src": "client",
+   "text": "pay res_6acfac86f8fc attempt 2: HTTP 409 in 44 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.739+00:00",
+   "fan": "fan-031",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.751+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "reserve B-14 attempt 2: HTTP 409 in 53 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.751+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "seat B-14 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.759+00:00",
+   "fan": "fan-099",
+   "src": "client",
+   "text": "pay res_4aa3550aac1a attempt 2: HTTP 409 in 43 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.759+00:00",
+   "fan": "fan-099",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.762+00:00",
+   "fan": "fan-068",
+   "src": "client",
+   "text": "pay res_01301411a331 attempt 2: HTTP 409 in 47 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.762+00:00",
+   "fan": "fan-068",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.764+00:00",
+   "fan": "fan-098",
+   "src": "client",
+   "text": "pay res_b7aad8b213d3 attempt 2: HTTP 409 in 70 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.764+00:00",
+   "fan": "fan-098",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.766+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "reserve D-31 attempt 1: HTTP 201 in 58 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.771+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve B-1 attempt 2: HTTP 409 in 24 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.772+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "seat B-1 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.775+00:00",
+   "fan": "fan-093",
+   "src": "client",
+   "text": "pay res_8cbf0d588f2a attempt 2: HTTP 409 in 29 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.775+00:00",
+   "fan": "fan-093",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.776+00:00",
+   "fan": "fan-023",
+   "src": "client",
+   "text": "pay res_ed921b4bf30c attempt 2: HTTP 409 in 85 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.776+00:00",
+   "fan": "fan-023",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.778+00:00",
+   "fan": "fan-072",
+   "src": "client",
+   "text": "pay res_4d63d08348e5 attempt 2: HTTP 409 in 19 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.778+00:00",
+   "fan": "fan-072",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.780+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve B-48 attempt 2: HTTP 409 in 84 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.780+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "seat B-48 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:57.782+00:00",
+   "fan": "fan-062",
+   "src": "client",
+   "text": "pay res_e4e9d3864fab attempt 2: HTTP 409 in 68 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.782+00:00",
+   "fan": "fan-062",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.820+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "reserve D-14 attempt 1: HTTP 201 in 70 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.825+00:00",
+   "fan": "fan-058",
+   "src": "client",
+   "text": "pay res_682c8dd62b54 attempt 2: HTTP 409 in 10 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.825+00:00",
+   "fan": "fan-058",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.827+00:00",
+   "fan": "fan-061",
+   "src": "client",
+   "text": "pay res_9d7d0080e810 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.827+00:00",
+   "fan": "fan-061",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.829+00:00",
+   "fan": "fan-077",
+   "src": "client",
+   "text": "pay res_8a0e1a1e0db4 attempt 2: HTTP 409 in 7 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.829+00:00",
+   "fan": "fan-077",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.829+00:00",
+   "fan": "fan-094",
+   "src": "client",
+   "text": "pay res_53a06ca5f03c attempt 2: HTTP 409 in 12 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.829+00:00",
+   "fan": "fan-094",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.850+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "pay res_c2848e8e330e attempt 1: HTTP 201 in 198 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.850+00:00",
+   "fan": "fan-087",
+   "src": "client",
+   "text": "CONFIRMED order ord_1a852471e842 for seat D-38"
+  },
+  {
+   "at": "2026-11-23T12:09:57.851+00:00",
+   "fan": "fan-091",
+   "src": "client",
+   "text": "pay res_5b6f208ac6ea attempt 2: HTTP 409 in 4 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.851+00:00",
+   "fan": "fan-091",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:57.991+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "pay res_8fec62a127a1 attempt 1: HTTP 201 in 225 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:57.991+00:00",
+   "fan": "fan-080",
+   "src": "client",
+   "text": "CONFIRMED order ord_3b9bebf2158b for seat D-31"
+  },
+  {
+   "at": "2026-11-23T12:09:58.037+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "pay res_064020245638 attempt 1: HTTP 201 in 216 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.037+00:00",
+   "fan": "fan-063",
+   "src": "client",
+   "text": "CONFIRMED order ord_773c7d1ca148 for seat D-14"
+  },
+  {
+   "at": "2026-11-23T12:09:58.178+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve C-39 attempt 1: TIMEOUT after 1015 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.178+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve C-39 backing off 0.519 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.210+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "pay res_eaecc2b420d2 attempt 1: TIMEOUT after 1008 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.210+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "pay res_eaecc2b420d2 backing off 0.511 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.214+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "pay res_8eec56913346 attempt 1: TIMEOUT after 1082 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.214+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "pay res_8eec56913346 backing off 0.589 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.269+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "pay res_1e5652fc8cba attempt 1: TIMEOUT after 1010 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.269+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "pay res_1e5652fc8cba backing off 0.538 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.300+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "pay res_51543a427df5 attempt 1: TIMEOUT after 1034 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.300+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "pay res_51543a427df5 backing off 0.522 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.301+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "pay res_36789741ca16 attempt 1: TIMEOUT after 1033 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.301+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "pay res_36789741ca16 backing off 0.591 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.424+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "pay res_0e210741c2c8 attempt 1: TIMEOUT after 1023 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.424+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "pay res_0e210741c2c8 backing off 0.544 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.425+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve D-2 attempt 1: TIMEOUT after 1019 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.425+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve D-2 backing off 0.536 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.549+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "pay res_bd0433813c2d attempt 1: TIMEOUT after 1027 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.549+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "pay res_bd0433813c2d backing off 0.542 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.627+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "pay res_6e9f537c9e22 attempt 1: TIMEOUT after 1024 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.627+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "pay res_6e9f537c9e22 backing off 0.574 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.727+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve C-42 attempt 1: TIMEOUT after 1002 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.727+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve C-42 backing off 0.523 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.727+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve C-46 attempt 1: TIMEOUT after 1009 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.727+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve C-46 backing off 0.536 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.729+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve C-39 attempt 2: HTTP 409 in 9 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.729+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "seat C-39 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:58.731+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "pay res_eaecc2b420d2 attempt 2: HTTP 409 in 9 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.731+00:00",
+   "fan": "fan-014",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:58.783+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve D-1 attempt 1: TIMEOUT after 1012 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.783+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve D-1 backing off 0.532 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.783+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve D-48 attempt 1: TIMEOUT after 1004 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.783+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve D-48 backing off 0.528 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:09:58.785+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "reserve E-39 attempt 1: HTTP 201 in 56 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.818+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "pay res_1e5652fc8cba attempt 2: HTTP 409 in 7 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.818+00:00",
+   "fan": "fan-024",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:58.820+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "pay res_8eec56913346 attempt 2: HTTP 409 in 6 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.820+00:00",
+   "fan": "fan-019",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:58.821+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "pay res_51543a427df5 attempt 2: HTTP 409 in 6 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.821+00:00",
+   "fan": "fan-043",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:58.894+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "pay res_36789741ca16 attempt 2: HTTP 409 in 5 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.895+00:00",
+   "fan": "fan-049",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:58.986+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "pay res_8f7a532834c1 attempt 1: HTTP 201 in 202 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.987+00:00",
+   "fan": "fan-038",
+   "src": "client",
+   "text": "CONFIRMED order ord_85e1feb49a43 for seat E-39"
+  },
+  {
+   "at": "2026-11-23T12:09:58.991+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve D-2 attempt 2: HTTP 409 in 23 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.991+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "seat D-2 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:58.995+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "pay res_0e210741c2c8 attempt 2: HTTP 409 in 22 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:58.995+00:00",
+   "fan": "fan-071",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:59.063+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "reserve F-2 attempt 1: HTTP 201 in 72 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.095+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "pay res_bd0433813c2d attempt 2: HTTP 409 in 3 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.095+00:00",
+   "fan": "fan-096",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:59.228+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "pay res_6e9f537c9e22 attempt 2: HTTP 409 in 12 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.228+00:00",
+   "fan": "fan-095",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  },
+  {
+   "at": "2026-11-23T12:09:59.272+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "pay res_f23077d19432 attempt 1: HTTP 201 in 209 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.272+00:00",
+   "fan": "fan-051",
+   "src": "client",
+   "text": "CONFIRMED order ord_b06b22878f1c for seat F-2"
+  },
+  {
+   "at": "2026-11-23T12:09:59.275+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve C-42 attempt 2: HTTP 409 in 12 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.275+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "seat C-42 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:59.280+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve C-46 attempt 2: HTTP 409 in 14 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.280+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "seat C-46 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:59.330+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "reserve E-42 attempt 1: HTTP 201 in 56 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.332+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "reserve E-46 attempt 1: HTTP 201 in 53 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.335+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve D-48 attempt 2: HTTP 409 in 10 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.335+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "seat D-48 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:59.337+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve D-1 attempt 2: HTTP 409 in 11 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.337+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "seat D-1 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:09:59.404+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "reserve F-1 attempt 1: HTTP 201 in 67 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.545+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "pay res_c2b5de188e2b attempt 1: HTTP 201 in 214 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.545+00:00",
+   "fan": "fan-041",
+   "src": "client",
+   "text": "CONFIRMED order ord_642341d4dcda for seat E-42"
+  },
+  {
+   "at": "2026-11-23T12:09:59.607+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "pay res_5da008112d7c attempt 1: HTTP 201 in 203 ms"
+  },
+  {
+   "at": "2026-11-23T12:09:59.607+00:00",
+   "fan": "fan-050",
+   "src": "client",
+   "text": "CONFIRMED order ord_1f9cc46b0283 for seat F-1"
+  },
+  {
+   "at": "2026-11-23T12:10:00.356+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve F-48 attempt 1: TIMEOUT after 1021 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:10:00.356+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve F-48 backing off 0.508 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:10:00.356+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "pay res_e1d1d1943e34 attempt 1: TIMEOUT after 1025 ms (ReadTimeout)"
+  },
+  {
+   "at": "2026-11-23T12:10:00.356+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "pay res_e1d1d1943e34 backing off 0.543 s (timeout)"
+  },
+  {
+   "at": "2026-11-23T12:10:00.870+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "reserve F-48 attempt 2: HTTP 409 in 3 ms"
+  },
+  {
+   "at": "2026-11-23T12:10:00.870+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "seat F-48 taken, trying the next seat"
+  },
+  {
+   "at": "2026-11-23T12:10:00.870+00:00",
+   "fan": "fan-097",
+   "src": "client",
+   "text": "GAVE UP: could not reserve"
+  },
+  {
+   "at": "2026-11-23T12:10:00.903+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "pay res_e1d1d1943e34 attempt 2: HTTP 409 in 3 ms"
+  },
+  {
+   "at": "2026-11-23T12:10:00.903+00:00",
+   "fan": "fan-045",
+   "src": "client",
+   "text": "GAVE UP: pay answered 409"
+  }
+ ],
+ "report": {
+  "events": [
+   {
+    "event_id": 1,
+    "capacity": 120,
+    "orders_confirmed": 0,
+    "unique_seats_sold": 0,
+    "duplicate_sales": 0,
+    "oversold_seats": [],
+    "seats_unavailable": 0,
+    "retried_duplicates": 0,
+    "fans_with_duplicate_holds": 0,
+    "fans_with_duplicate_orders": 0
+   },
+   {
+    "event_id": 2,
+    "capacity": 500,
+    "orders_confirmed": 0,
+    "unique_seats_sold": 0,
+    "duplicate_sales": 0,
+    "oversold_seats": [],
+    "seats_unavailable": 0,
+    "retried_duplicates": 0,
+    "fans_with_duplicate_holds": 0,
+    "fans_with_duplicate_orders": 0
+   },
+   {
+    "event_id": 3,
+    "capacity": 1000,
+    "orders_confirmed": 99,
+    "unique_seats_sold": 99,
+    "duplicate_sales": 0,
+    "oversold_seats": [],
+    "seats_unavailable": 130,
+    "retried_duplicates": 30,
+    "fans_with_duplicate_holds": 24,
+    "fans_with_duplicate_orders": 0
+   }
+  ],
+  "duplicate_sales_total": 0,
+  "retried_duplicates_total": 30,
+  "responses_dropped_after_commit": 66,
+  "dropped_responses": [
+   {
+    "at": "2026-11-23T12:09:55.507+00:00",
+    "path": "/reservations",
+    "fan": "fan-003",
+    "id": "res_1052929d1023",
+    "seat_id": "A-4"
+   },
+   {
+    "at": "2026-11-23T12:09:55.508+00:00",
+    "path": "/reservations",
+    "fan": "fan-006",
+    "id": "res_c2d47c617f81",
+    "seat_id": "A-7"
+   },
+   {
+    "at": "2026-11-23T12:09:55.527+00:00",
+    "path": "/reservations",
+    "fan": "fan-012",
+    "id": "res_d50e68ff4a56",
+    "seat_id": "A-13"
+   },
+   {
+    "at": "2026-11-23T12:09:55.528+00:00",
+    "path": "/reservations",
+    "fan": "fan-014",
+    "id": "res_c7fd66376023",
+    "seat_id": "A-15"
+   },
+   {
+    "at": "2026-11-23T12:09:55.543+00:00",
+    "path": "/reservations",
+    "fan": "fan-024",
+    "id": "res_456b4e48829c",
+    "seat_id": "A-25"
+   },
+   {
+    "at": "2026-11-23T12:09:55.544+00:00",
+    "path": "/reservations",
+    "fan": "fan-019",
+    "id": "res_5111ac99b550",
+    "seat_id": "A-20"
+   },
+   {
+    "at": "2026-11-23T12:09:55.584+00:00",
+    "path": "/reservations",
+    "fan": "fan-042",
+    "id": "res_21278d8e0ae0",
+    "seat_id": "A-43"
+   },
+   {
+    "at": "2026-11-23T12:09:55.602+00:00",
+    "path": "/reservations",
+    "fan": "fan-038",
+    "id": "res_dc607cf35102",
+    "seat_id": "A-39"
+   },
+   {
+    "at": "2026-11-23T12:09:55.623+00:00",
+    "path": "/reservations",
+    "fan": "fan-049",
+    "id": "res_8dd7c317f1e5",
+    "seat_id": "A-50"
+   },
+   {
+    "at": "2026-11-23T12:09:55.635+00:00",
+    "path": "/reservations",
+    "fan": "fan-052",
+    "id": "res_3af212b6f4e8",
+    "seat_id": "B-3"
+   },
+   {
+    "at": "2026-11-23T12:09:55.665+00:00",
+    "path": "/reservations",
+    "fan": "fan-059",
+    "id": "res_23b43b236036",
+    "seat_id": "B-10"
+   },
+   {
+    "at": "2026-11-23T12:09:55.679+00:00",
+    "path": "/reservations",
+    "fan": "fan-043",
+    "id": "res_74b217736ef5",
+    "seat_id": "A-44"
+   },
+   {
+    "at": "2026-11-23T12:09:55.818+00:00",
+    "path": "/orders",
+    "fan": "fan-020",
+    "id": "ord_c64ac18e6033",
+    "seat_id": "A-21"
+   },
+   {
+    "at": "2026-11-23T12:09:55.853+00:00",
+    "path": "/reservations",
+    "fan": "fan-071",
+    "id": "res_d8a385ae68c3",
+    "seat_id": "B-22"
+   },
+   {
+    "at": "2026-11-23T12:09:55.882+00:00",
+    "path": "/reservations",
+    "fan": "fan-051",
+    "id": "res_1055580f225f",
+    "seat_id": "B-2"
+   },
+   {
+    "at": "2026-11-23T12:09:55.915+00:00",
+    "path": "/reservations",
+    "fan": "fan-037",
+    "id": "res_ae687f511c0d",
+    "seat_id": "A-38"
+   },
+   {
+    "at": "2026-11-23T12:09:55.947+00:00",
+    "path": "/reservations",
+    "fan": "fan-096",
+    "id": "res_e567a97fa33e",
+    "seat_id": "B-47"
+   },
+   {
+    "at": "2026-11-23T12:09:55.976+00:00",
+    "path": "/reservations",
+    "fan": "fan-095",
+    "id": "res_96f1313355ce",
+    "seat_id": "B-46"
+   },
+   {
+    "at": "2026-11-23T12:09:55.976+00:00",
+    "path": "/orders",
+    "fan": "fan-065",
+    "id": "ord_e5dba76c7467",
+    "seat_id": "B-16"
+   },
+   {
+    "at": "2026-11-23T12:09:56.056+00:00",
+    "path": "/reservations",
+    "fan": "fan-087",
+    "id": "res_be26b986ede2",
+    "seat_id": "B-38"
+   },
+   {
+    "at": "2026-11-23T12:09:56.104+00:00",
+    "path": "/orders",
+    "fan": "fan-000",
+    "id": "ord_efbedfd70b14",
+    "seat_id": "A-1"
+   },
+   {
+    "at": "2026-11-23T12:09:56.104+00:00",
+    "path": "/orders",
+    "fan": "fan-085",
+    "id": "ord_5c5e2538dc53",
+    "seat_id": "B-36"
+   },
+   {
+    "at": "2026-11-23T12:09:56.171+00:00",
+    "path": "/reservations",
+    "fan": "fan-041",
+    "id": "res_de20b38fa61e",
+    "seat_id": "A-42"
+   },
+   {
+    "at": "2026-11-23T12:09:56.178+00:00",
+    "path": "/reservations",
+    "fan": "fan-080",
+    "id": "res_a8c4602509fc",
+    "seat_id": "B-31"
+   },
+   {
+    "at": "2026-11-23T12:09:56.197+00:00",
+    "path": "/orders",
+    "fan": "fan-056",
+    "id": "ord_ae5c2a3c17bc",
+    "seat_id": "B-7"
+   },
+   {
+    "at": "2026-11-23T12:09:56.198+00:00",
+    "path": "/orders",
+    "fan": "fan-033",
+    "id": "ord_3e11ef22995d",
+    "seat_id": "A-34"
+   },
+   {
+    "at": "2026-11-23T12:09:56.213+00:00",
+    "path": "/reservations",
+    "fan": "fan-045",
+    "id": "res_643228129dda",
+    "seat_id": "A-46"
+   },
+   {
+    "at": "2026-11-23T12:09:56.213+00:00",
+    "path": "/orders",
+    "fan": "fan-082",
+    "id": "ord_ef3d113f1f81",
+    "seat_id": "B-33"
+   },
+   {
+    "at": "2026-11-23T12:09:56.226+00:00",
+    "path": "/reservations",
+    "fan": "fan-063",
+    "id": "res_8d2b96024c59",
+    "seat_id": "B-14"
+   },
+   {
+    "at": "2026-11-23T12:09:56.226+00:00",
+    "path": "/reservations",
+    "fan": "fan-097",
+    "id": "res_2200553c55eb",
+    "seat_id": "B-48"
+   },
+   {
+    "at": "2026-11-23T12:09:56.226+00:00",
+    "path": "/reservations",
+    "fan": "fan-050",
+    "id": "res_a6e23c24873a",
+    "seat_id": "B-1"
+   },
+   {
+    "at": "2026-11-23T12:09:56.226+00:00",
+    "path": "/orders",
+    "fan": "fan-047",
+    "id": "ord_4da511e16ec8",
+    "seat_id": "A-48"
+   },
+   {
+    "at": "2026-11-23T12:09:56.227+00:00",
+    "path": "/orders",
+    "fan": "fan-064",
+    "id": "ord_848fb5ec4a20",
+    "seat_id": "B-15"
+   },
+   {
+    "at": "2026-11-23T12:09:56.227+00:00",
+    "path": "/orders",
+    "fan": "fan-036",
+    "id": "ord_68456eaa5798",
+    "seat_id": "A-37"
+   },
+   {
+    "at": "2026-11-23T12:09:56.272+00:00",
+    "path": "/orders",
+    "fan": "fan-022",
+    "id": "ord_fbe1bad441dc",
+    "seat_id": "A-23"
+   },
+   {
+    "at": "2026-11-23T12:09:56.316+00:00",
+    "path": "/orders",
+    "fan": "fan-016",
+    "id": "ord_71352e5bb7d4",
+    "seat_id": "A-17"
+   },
+   {
+    "at": "2026-11-23T12:09:56.322+00:00",
+    "path": "/orders",
+    "fan": "fan-062",
+    "id": "ord_6fdee1986ebf",
+    "seat_id": "B-13"
+   },
+   {
+    "at": "2026-11-23T12:09:56.325+00:00",
+    "path": "/orders",
+    "fan": "fan-031",
+    "id": "ord_21ecb76003a7",
+    "seat_id": "A-32"
+   },
+   {
+    "at": "2026-11-23T12:09:56.327+00:00",
+    "path": "/orders",
+    "fan": "fan-023",
+    "id": "ord_e6ba1a18d6f6",
+    "seat_id": "A-24"
+   },
+   {
+    "at": "2026-11-23T12:09:56.328+00:00",
+    "path": "/orders",
+    "fan": "fan-098",
+    "id": "ord_89fe65db00fa",
+    "seat_id": "B-49"
+   },
+   {
+    "at": "2026-11-23T12:09:56.362+00:00",
+    "path": "/orders",
+    "fan": "fan-093",
+    "id": "ord_8ee524a29b5b",
+    "seat_id": "B-44"
+   },
+   {
+    "at": "2026-11-23T12:09:56.364+00:00",
+    "path": "/orders",
+    "fan": "fan-046",
+    "id": "ord_5bf2caf2d11d",
+    "seat_id": "A-47"
+   },
+   {
+    "at": "2026-11-23T12:09:56.392+00:00",
+    "path": "/orders",
+    "fan": "fan-099",
+    "id": "ord_9e5eddc15faf",
+    "seat_id": "B-50"
+   },
+   {
+    "at": "2026-11-23T12:09:56.393+00:00",
+    "path": "/orders",
+    "fan": "fan-068",
+    "id": "ord_0dc95f721966",
+    "seat_id": "B-19"
+   },
+   {
+    "at": "2026-11-23T12:09:56.424+00:00",
+    "path": "/orders",
+    "fan": "fan-061",
+    "id": "ord_1d870f5bddc9",
+    "seat_id": "B-12"
+   },
+   {
+    "at": "2026-11-23T12:09:56.425+00:00",
+    "path": "/orders",
+    "fan": "fan-072",
+    "id": "ord_0499374a6649",
+    "seat_id": "B-23"
+   },
+   {
+    "at": "2026-11-23T12:09:56.425+00:00",
+    "path": "/orders",
+    "fan": "fan-077",
+    "id": "ord_2d1e495603b9",
+    "seat_id": "B-28"
+   },
+   {
+    "at": "2026-11-23T12:09:56.459+00:00",
+    "path": "/orders",
+    "fan": "fan-058",
+    "id": "ord_e83920b76161",
+    "seat_id": "B-9"
+   },
+   {
+    "at": "2026-11-23T12:09:56.460+00:00",
+    "path": "/orders",
+    "fan": "fan-094",
+    "id": "ord_4e2d834074c4",
+    "seat_id": "B-45"
+   },
+   {
+    "at": "2026-11-23T12:09:56.460+00:00",
+    "path": "/orders",
+    "fan": "fan-091",
+    "id": "ord_fc332037d60f",
+    "seat_id": "B-42"
+   },
+   {
+    "at": "2026-11-23T12:09:57.210+00:00",
+    "path": "/reservations",
+    "fan": "fan-038",
+    "id": "res_8296634abd1c",
+    "seat_id": "C-39"
+   },
+   {
+    "at": "2026-11-23T12:09:57.394+00:00",
+    "path": "/orders",
+    "fan": "fan-014",
+    "id": "ord_c9b21a379fa3",
+    "seat_id": "C-15"
+   },
+   {
+    "at": "2026-11-23T12:09:57.399+00:00",
+    "path": "/orders",
+    "fan": "fan-019",
+    "id": "ord_e26973b99de4",
+    "seat_id": "C-20"
+   },
+   {
+    "at": "2026-11-23T12:09:57.445+00:00",
+    "path": "/reservations",
+    "fan": "fan-051",
+    "id": "res_00ab42a9974a",
+    "seat_id": "D-2"
+   },
+   {
+    "at": "2026-11-23T12:09:57.446+00:00",
+    "path": "/orders",
+    "fan": "fan-024",
+    "id": "ord_9f2a490ddf02",
+    "seat_id": "C-25"
+   },
+   {
+    "at": "2026-11-23T12:09:57.488+00:00",
+    "path": "/orders",
+    "fan": "fan-049",
+    "id": "ord_0bd8c565a778",
+    "seat_id": "C-50"
+   },
+   {
+    "at": "2026-11-23T12:09:57.488+00:00",
+    "path": "/orders",
+    "fan": "fan-043",
+    "id": "ord_a730833942b7",
+    "seat_id": "C-44"
+   },
+   {
+    "at": "2026-11-23T12:09:57.598+00:00",
+    "path": "/orders",
+    "fan": "fan-071",
+    "id": "ord_6da59ddcefdd",
+    "seat_id": "D-22"
+   },
+   {
+    "at": "2026-11-23T12:09:57.710+00:00",
+    "path": "/orders",
+    "fan": "fan-096",
+    "id": "ord_228f33accd41",
+    "seat_id": "D-47"
+   },
+   {
+    "at": "2026-11-23T12:09:57.773+00:00",
+    "path": "/reservations",
+    "fan": "fan-041",
+    "id": "res_92c0b6c19e5a",
+    "seat_id": "C-42"
+   },
+   {
+    "at": "2026-11-23T12:09:57.816+00:00",
+    "path": "/reservations",
+    "fan": "fan-045",
+    "id": "res_b4d06cd70311",
+    "seat_id": "C-46"
+   },
+   {
+    "at": "2026-11-23T12:09:57.816+00:00",
+    "path": "/orders",
+    "fan": "fan-095",
+    "id": "ord_b5eb55eeef89",
+    "seat_id": "D-46"
+   },
+   {
+    "at": "2026-11-23T12:09:57.819+00:00",
+    "path": "/reservations",
+    "fan": "fan-050",
+    "id": "res_5e17c900b508",
+    "seat_id": "D-1"
+   },
+   {
+    "at": "2026-11-23T12:09:57.819+00:00",
+    "path": "/reservations",
+    "fan": "fan-097",
+    "id": "res_c27af26f64de",
+    "seat_id": "D-48"
+   },
+   {
+    "at": "2026-11-23T12:09:59.402+00:00",
+    "path": "/reservations",
+    "fan": "fan-097",
+    "id": "res_7a2aebf8689c",
+    "seat_id": "F-48"
+   },
+   {
+    "at": "2026-11-23T12:09:59.544+00:00",
+    "path": "/orders",
+    "fan": "fan-045",
+    "id": "ord_5866660e4678",
+    "seat_id": "E-46"
+   }
+  ],
+  "orders_by_idempotency_key": {
+   "fan-001-pay-res_3c9b67802a1d-attempt-1": 1,
+   "fan-004-pay-res_97c521169166-attempt-1": 1,
+   "fan-009-pay-res_2c8cac89c686-attempt-1": 1,
+   "fan-018-pay-res_ce546b337c23-attempt-1": 1,
+   "fan-002-pay-res_9ec7ca4ed768-attempt-1": 1,
+   "fan-008-pay-res_c10785408c6d-attempt-1": 1,
+   "fan-011-pay-res_3a03241d1cb2-attempt-1": 1,
+   "fan-005-pay-res_8848e15cc715-attempt-1": 1,
+   "fan-010-pay-res_26b10eee2c97-attempt-1": 1,
+   "fan-020-pay-res_ae7fbca41312-attempt-1": 1,
+   "fan-017-pay-res_11e8a6c77e18-attempt-1": 1,
+   "fan-026-pay-res_6a21248e1d9c-attempt-1": 1,
+   "fan-015-pay-res_879660988c77-attempt-1": 1,
+   "fan-034-pay-res_f807465c09d6-attempt-1": 1,
+   "fan-070-pay-res_a7291bd5fe2b-attempt-1": 1,
+   "fan-013-pay-res_1ae43b1f27e6-attempt-1": 1,
+   "fan-065-pay-res_25fcfdd12788-attempt-1": 1,
+   "fan-028-pay-res_41ca254cd7c1-attempt-1": 1,
+   "fan-081-pay-res_1a00e8b0d3e4-attempt-1": 1,
+   "fan-025-pay-res_39176c39616b-attempt-1": 1,
+   "fan-000-pay-res_a8e47cc91bc8-attempt-1": 1,
+   "fan-085-pay-res_476fcb23d6a4-attempt-1": 1,
+   "fan-073-pay-res_d95d789f8036-attempt-1": 1,
+   "fan-056-pay-res_15481c6e6d47-attempt-1": 1,
+   "fan-033-pay-res_82d7e4876e03-attempt-1": 1,
+   "fan-035-pay-res_b8ffce22c0f3-attempt-1": 1,
+   "fan-082-pay-res_68a1a9a28387-attempt-1": 1,
+   "fan-047-pay-res_850b7b8dc561-attempt-1": 1,
+   "fan-088-pay-res_be63454287ec-attempt-1": 1,
+   "fan-064-pay-res_9543f1719fec-attempt-1": 1,
+   "fan-036-pay-res_d33d6168b958-attempt-1": 1,
+   "fan-021-pay-res_137393327163-attempt-1": 1,
+   "fan-022-pay-res_f8c05836519e-attempt-1": 1,
+   "fan-079-pay-res_f53075bf8020-attempt-1": 1,
+   "fan-016-pay-res_79e06229f8d0-attempt-1": 1,
+   "fan-083-pay-res_957bfe9de664-attempt-1": 1,
+   "fan-078-pay-res_ee74e02ba162-attempt-1": 1,
+   "fan-029-pay-res_7afa0906ceb7-attempt-1": 1,
+   "fan-075-pay-res_d111d58805ec-attempt-1": 1,
+   "fan-062-pay-res_e4e9d3864fab-attempt-1": 1,
+   "fan-048-pay-res_076f3cd30081-attempt-1": 1,
+   "fan-039-pay-res_7b8103501c6f-attempt-1": 1,
+   "fan-044-pay-res_83ee90ddcd7a-attempt-1": 1,
+   "fan-031-pay-res_6acfac86f8fc-attempt-1": 1,
+   "fan-007-pay-res_375349213cd3-attempt-1": 1,
+   "fan-023-pay-res_ed921b4bf30c-attempt-1": 1,
+   "fan-098-pay-res_b7aad8b213d3-attempt-1": 1,
+   "fan-076-pay-res_ca599bd08d34-attempt-1": 1,
+   "fan-027-pay-res_a40742437dad-attempt-1": 1,
+   "fan-032-pay-res_23d11e16d40b-attempt-1": 1,
+   "fan-074-pay-res_51a09bb3437f-attempt-1": 1,
+   "fan-054-pay-res_98aad81f5d97-attempt-1": 1,
+   "fan-093-pay-res_8cbf0d588f2a-attempt-1": 1,
+   "fan-067-pay-res_cf7afff5e0d6-attempt-1": 1,
+   "fan-030-pay-res_bb3c27b7255d-attempt-1": 1,
+   "fan-046-pay-res_267fe80ee7d4-attempt-1": 1,
+   "fan-099-pay-res_4aa3550aac1a-attempt-1": 1,
+   "fan-084-pay-res_5486e3ba1182-attempt-1": 1,
+   "fan-068-pay-res_01301411a331-attempt-1": 1,
+   "fan-055-pay-res_c63949a89160-attempt-1": 1,
+   "fan-069-pay-res_4b115d140b9d-attempt-1": 1,
+   "fan-061-pay-res_9d7d0080e810-attempt-1": 1,
+   "fan-072-pay-res_4d63d08348e5-attempt-1": 1,
+   "fan-077-pay-res_8a0e1a1e0db4-attempt-1": 1,
+   "fan-089-pay-res_6b4c5e4f1a13-attempt-1": 1,
+   "fan-090-pay-res_7760f355d02a-attempt-1": 1,
+   "fan-060-pay-res_6a213432d6c1-attempt-1": 1,
+   "fan-053-pay-res_2de2186ba7e6-attempt-1": 1,
+   "fan-066-pay-res_23069b8b5a77-attempt-1": 1,
+   "fan-092-pay-res_72233cc0f627-attempt-1": 1,
+   "fan-086-pay-res_b4292656448f-attempt-1": 1,
+   "fan-040-pay-res_a25ad99290c2-attempt-1": 1,
+   "fan-057-pay-res_22d15b576e7c-attempt-1": 1,
+   "fan-058-pay-res_682c8dd62b54-attempt-1": 1,
+   "fan-094-pay-res_53a06ca5f03c-attempt-1": 1,
+   "fan-091-pay-res_5b6f208ac6ea-attempt-1": 1,
+   "fan-012-pay-res_4b2d944263a6-attempt-1": 1,
+   "fan-006-pay-res_d24c364a147d-attempt-1": 1,
+   "fan-014-pay-res_eaecc2b420d2-attempt-1": 1,
+   "fan-003-pay-res_e326409a056a-attempt-1": 1,
+   "fan-042-pay-res_dba55d73c458-attempt-1": 1,
+   "fan-019-pay-res_8eec56913346-attempt-1": 1,
+   "fan-024-pay-res_1e5652fc8cba-attempt-1": 1,
+   "fan-052-pay-res_b8a29b6462ac-attempt-1": 1,
+   "fan-059-pay-res_030209ef4e9a-attempt-1": 1,
+   "fan-049-pay-res_36789741ca16-attempt-1": 1,
+   "fan-043-pay-res_51543a427df5-attempt-1": 1,
+   "fan-071-pay-res_0e210741c2c8-attempt-1": 1,
+   "fan-096-pay-res_bd0433813c2d-attempt-1": 1,
+   "fan-037-pay-res_be192790bf69-attempt-1": 1,
+   "fan-095-pay-res_6e9f537c9e22-attempt-1": 1,
+   "fan-087-pay-res_c2848e8e330e-attempt-1": 1,
+   "fan-080-pay-res_8fec62a127a1-attempt-1": 1,
+   "fan-063-pay-res_064020245638-attempt-1": 1,
+   "fan-038-pay-res_8f7a532834c1-attempt-1": 1,
+   "fan-051-pay-res_f23077d19432-attempt-1": 1,
+   "fan-041-pay-res_c2b5de188e2b-attempt-1": 1,
+   "fan-045-pay-res_e1d1d1943e34-attempt-1": 1,
+   "fan-050-pay-res_5da008112d7c-attempt-1": 1
+  },
+  "duplicate_orders_same_key": 0,
+  "reservations_by_idempotency_key": {
+   "fan-000-reserve-A-1-attempt-1": 1,
+   "fan-001-reserve-A-2-attempt-1": 1,
+   "fan-002-reserve-A-3-attempt-1": 1,
+   "fan-004-reserve-A-5-attempt-1": 1,
+   "fan-003-reserve-A-4-attempt-1": 1,
+   "fan-009-reserve-A-10-attempt-1": 1,
+   "fan-008-reserve-A-9-attempt-1": 1,
+   "fan-010-reserve-A-11-attempt-1": 1,
+   "fan-007-reserve-A-8-attempt-1": 1,
+   "fan-005-reserve-A-6-attempt-1": 1,
+   "fan-006-reserve-A-7-attempt-1": 1,
+   "fan-012-reserve-A-13-attempt-1": 1,
+   "fan-017-reserve-A-18-attempt-1": 1,
+   "fan-011-reserve-A-12-attempt-1": 1,
+   "fan-016-reserve-A-17-attempt-1": 1,
+   "fan-018-reserve-A-19-attempt-1": 1,
+   "fan-015-reserve-A-16-attempt-1": 1,
+   "fan-013-reserve-A-14-attempt-1": 1,
+   "fan-014-reserve-A-15-attempt-1": 1,
+   "fan-024-reserve-A-25-attempt-1": 1,
+   "fan-022-reserve-A-23-attempt-1": 1,
+   "fan-023-reserve-A-24-attempt-1": 1,
+   "fan-027-reserve-A-28-attempt-1": 1,
+   "fan-019-reserve-A-20-attempt-1": 1,
+   "fan-021-reserve-A-22-attempt-1": 1,
+   "fan-020-reserve-A-21-attempt-1": 1,
+   "fan-035-reserve-A-36-attempt-1": 1,
+   "fan-029-reserve-A-30-attempt-1": 1,
+   "fan-030-reserve-A-31-attempt-1": 1,
+   "fan-026-reserve-A-27-attempt-1": 1,
+   "fan-025-reserve-A-26-attempt-1": 1,
+   "fan-028-reserve-A-29-attempt-1": 1,
+   "fan-032-reserve-A-33-attempt-1": 1,
+   "fan-031-reserve-A-32-attempt-1": 1,
+   "fan-034-reserve-A-35-attempt-1": 1,
+   "fan-042-reserve-A-43-attempt-1": 1,
+   "fan-039-reserve-A-40-attempt-1": 1,
+   "fan-036-reserve-A-37-attempt-1": 1,
+   "fan-038-reserve-A-39-attempt-1": 1,
+   "fan-049-reserve-A-50-attempt-1": 1,
+   "fan-052-reserve-B-3-attempt-1": 1,
+   "fan-059-reserve-B-10-attempt-1": 1,
+   "fan-043-reserve-A-44-attempt-1": 1,
+   "fan-070-reserve-B-21-attempt-1": 1,
+   "fan-065-reserve-B-16-attempt-1": 1,
+   "fan-067-reserve-B-18-attempt-1": 1,
+   "fan-062-reserve-B-13-attempt-1": 1,
+   "fan-081-reserve-B-32-attempt-1": 1,
+   "fan-083-reserve-B-34-attempt-1": 1,
+   "fan-088-reserve-B-39-attempt-1": 1,
+   "fan-056-reserve-B-7-attempt-1": 1,
+   "fan-093-reserve-B-44-attempt-1": 1,
+   "fan-071-reserve-B-22-attempt-1": 1,
+   "fan-085-reserve-B-36-attempt-1": 1,
+   "fan-075-reserve-B-26-attempt-1": 1,
+   "fan-098-reserve-B-49-attempt-1": 1,
+   "fan-051-reserve-B-2-attempt-1": 1,
+   "fan-073-reserve-B-24-attempt-1": 1,
+   "fan-079-reserve-B-30-attempt-1": 1,
+   "fan-037-reserve-A-38-attempt-1": 1,
+   "fan-044-reserve-A-45-attempt-1": 1,
+   "fan-054-reserve-B-5-attempt-1": 1,
+   "fan-096-reserve-B-47-attempt-1": 1,
+   "fan-095-reserve-B-46-attempt-1": 1,
+   "fan-033-reserve-A-34-attempt-1": 1,
+   "fan-082-reserve-B-33-attempt-1": 1,
+   "fan-047-reserve-A-48-attempt-1": 1,
+   "fan-064-reserve-B-15-attempt-1": 1,
+   "fan-078-reserve-B-29-attempt-1": 1,
+   "fan-084-reserve-B-35-attempt-1": 1,
+   "fan-048-reserve-A-49-attempt-1": 1,
+   "fan-087-reserve-B-38-attempt-1": 1,
+   "fan-076-reserve-B-27-attempt-1": 1,
+   "fan-074-reserve-B-25-attempt-1": 1,
+   "fan-046-reserve-A-47-attempt-1": 1,
+   "fan-099-reserve-B-50-attempt-1": 1,
+   "fan-055-reserve-B-6-attempt-1": 1,
+   "fan-094-reserve-B-45-attempt-1": 1,
+   "fan-068-reserve-B-19-attempt-1": 1,
+   "fan-066-reserve-B-17-attempt-1": 1,
+   "fan-092-reserve-B-43-attempt-1": 1,
+   "fan-069-reserve-B-20-attempt-1": 1,
+   "fan-072-reserve-B-23-attempt-1": 1,
+   "fan-089-reserve-B-40-attempt-1": 1,
+   "fan-086-reserve-B-37-attempt-1": 1,
+   "fan-041-reserve-A-42-attempt-1": 1,
+   "fan-057-reserve-B-8-attempt-1": 1,
+   "fan-060-reserve-B-11-attempt-1": 1,
+   "fan-080-reserve-B-31-attempt-1": 1,
+   "fan-090-reserve-B-41-attempt-1": 1,
+   "fan-058-reserve-B-9-attempt-1": 1,
+   "fan-077-reserve-B-28-attempt-1": 1,
+   "fan-053-reserve-B-4-attempt-1": 1,
+   "fan-061-reserve-B-12-attempt-1": 1,
+   "fan-040-reserve-A-41-attempt-1": 1,
+   "fan-045-reserve-A-46-attempt-1": 1,
+   "fan-063-reserve-B-14-attempt-1": 1,
+   "fan-097-reserve-B-48-attempt-1": 1,
+   "fan-091-reserve-B-42-attempt-1": 1,
+   "fan-050-reserve-B-1-attempt-1": 1,
+   "fan-012-reserve-C-13-attempt-1": 1,
+   "fan-006-reserve-C-7-attempt-1": 1,
+   "fan-019-reserve-C-20-attempt-1": 1,
+   "fan-003-reserve-C-4-attempt-1": 1,
+   "fan-014-reserve-C-15-attempt-1": 1,
+   "fan-038-reserve-C-39-attempt-1": 1,
+   "fan-042-reserve-C-43-attempt-1": 1,
+   "fan-024-reserve-C-25-attempt-1": 1,
+   "fan-052-reserve-D-3-attempt-1": 1,
+   "fan-059-reserve-D-10-attempt-1": 1,
+   "fan-043-reserve-C-44-attempt-1": 1,
+   "fan-049-reserve-C-50-attempt-1": 1,
+   "fan-071-reserve-D-22-attempt-1": 1,
+   "fan-051-reserve-D-2-attempt-1": 1,
+   "fan-096-reserve-D-47-attempt-1": 1,
+   "fan-037-reserve-C-38-attempt-1": 1,
+   "fan-095-reserve-D-46-attempt-1": 1,
+   "fan-087-reserve-D-38-attempt-1": 1,
+   "fan-080-reserve-D-31-attempt-1": 1,
+   "fan-041-reserve-C-42-attempt-1": 1,
+   "fan-045-reserve-C-46-attempt-1": 1,
+   "fan-063-reserve-D-14-attempt-1": 1,
+   "fan-050-reserve-D-1-attempt-1": 1,
+   "fan-097-reserve-D-48-attempt-1": 1,
+   "fan-038-reserve-E-39-attempt-1": 1,
+   "fan-051-reserve-F-2-attempt-1": 1,
+   "fan-041-reserve-E-42-attempt-1": 1,
+   "fan-045-reserve-E-46-attempt-1": 1,
+   "fan-097-reserve-F-48-attempt-1": 1,
+   "fan-050-reserve-F-1-attempt-1": 1
+  },
+  "duplicate_reservations_same_key": 0,
+  "idempotency_keys_stored": 229
+ }
+}

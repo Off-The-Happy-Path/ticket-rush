@@ -41,8 +41,10 @@ class Fan:
 
     async def call(self, path, body, label, key):
         """POST with the same Idempotency-Key on every attempt. Returns (response or None, attempts)."""
-        headers = {"Idempotency-Key": key} if key else {}
         for attempt in range(1, ATTEMPTS + 1):
+            # --id-per-attempt: the header changes on every attempt, like a request ID does
+            sent = f"{key}-attempt-{attempt}" if self.args.id_per_attempt else key
+            headers = {"Idempotency-Key": sent}
             t0 = time.perf_counter()
             try:
                 resp = await self.client.post(path, json=body, headers=headers, timeout=self.args.timeout)
@@ -103,6 +105,8 @@ async def main():
     p.add_argument("--fans", type=int, default=100)
     p.add_argument("--timeout", type=float, default=1.0)
     p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--id-per-attempt", action="store_true",
+                   help="send a different header value on every attempt (a request ID, not a key)")
     p.add_argument("--out", required=True)
     args = p.parse_args()
 

@@ -48,3 +48,29 @@
  "duplicate_reservations_same_key": 0,
  "idempotency_keys_stored": 199
 }
+{
+ "file": "idperattempt-correct.json",
+ "fans": 100,
+ "http_calls": 295,
+ "calls_by_outcome": {
+  "201": 163,
+  "timeout": 66,
+  "409": 66
+ },
+ "client_timeouts": 66,
+ "replayed_responses": 0,
+ "in_progress_answers": 0,
+ "fans_confirmed": 64,
+ "fans_told_failed": 36,
+ "told_failed_but_server_committed": 36,
+ "responses_dropped_server": 66,
+ "orders_confirmed": 99,
+ "seats_unavailable_on_server": 130,
+ "duplicate_sales_same_seat": 0,
+ "retried_duplicates": 30,
+ "fans_with_duplicate_holds": 24,
+ "fans_with_duplicate_orders": 0,
+ "duplicate_orders_same_key": 0,
+ "duplicate_reservations_same_key": 0,
+ "idempotency_keys_stored": 229
+}
