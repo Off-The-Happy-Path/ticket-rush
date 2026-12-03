@@ -1,0 +1,238 @@
+run,test,attempt,result,started_utc,millis,error
+1,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:33:10.821Z,1972,
+1,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:33:12.856Z,114,1 expectation failed. Expected status code <201> but was <409>.
+1,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:33:13.002Z,74,
+1,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:12.850Z,492,1 expectation failed. Expected status code <201> but was <404>.
+1,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:13.365Z,311,
+2,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:33:19.436Z,1957,
+2,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:33:21.468Z,113,1 expectation failed. Expected status code <201> but was <409>.
+2,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:33:21.614Z,79,
+2,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:21.462Z,498,1 expectation failed. Expected status code <201> but was <404>.
+2,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:21.981Z,329,
+3,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:33:28.320Z,1998,
+3,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:33:30.381Z,77,
+3,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:30.381Z,88,1 expectation failed. Expected status code <201> but was <409>.
+3,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:30.486Z,619,
+4,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:33:36.824Z,1964,
+4,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:33:38.851Z,77,
+4,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:38.851Z,93,1 expectation failed. Expected status code <201> but was <409>.
+4,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:38.963Z,679,
+5,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:33:45.384Z,1973,
+5,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:33:47.443Z,70,
+5,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:47.443Z,85,1 expectation failed. Expected status code <201> but was <409>.
+5,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:47.549Z,661,
+6,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:33:53.963Z,1921,1 expectation failed. Expected status code <201> but was <409>.
+6,FlakyHoldTest.expiredHoldFreesTheSeat,2,PASS,2026-11-28T12:33:55.913Z,1973,
+6,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:33:57.937Z,73,1 expectation failed. Expected status code <201> but was <409>.
+6,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:33:58.029Z,75,
+6,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:33:57.931Z,459,1 expectation failed. Expected status code <201> but was <404>.
+6,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:33:58.413Z,304,
+7,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:34:04.405Z,1961,
+7,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:34:06.434Z,70,
+7,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:06.434Z,81,1 expectation failed. Expected status code <201> but was <409>.
+7,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:06.536Z,697,
+8,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:34:13.074Z,1913,1 expectation failed. Expected status code <201> but was <409>.
+8,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:34:15.015Z,1905,1 expectation failed. Expected status code <201> but was <409>.
+8,FlakyHoldTest.expiredHoldFreesTheSeat,3,FAIL,2026-11-28T12:34:16.938Z,1895,1 expectation failed. Expected status code <201> but was <409>.
+8,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:34:18.890Z,78,1 expectation failed. Expected status code <201> but was <409>.
+8,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:34:18.990Z,71,
+8,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:18.885Z,472,1 expectation failed. Expected status code <201> but was <404>.
+8,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:19.390Z,301,
+9,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:34:25.895Z,1991,
+9,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:34:27.955Z,67,
+9,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:27.955Z,78,1 expectation failed. Expected status code <201> but was <409>.
+9,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:28.049Z,616,
+10,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:34:34.301Z,1974,
+10,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:34:36.340Z,92,1 expectation failed. Expected status code <201> but was <409>.
+10,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:34:36.459Z,69,
+10,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:36.335Z,475,1 expectation failed. Expected status code <201> but was <404>.
+10,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:36.829Z,331,
+11,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:34:42.864Z,1967,
+11,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:34:44.886Z,84,
+11,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:44.886Z,95,1 expectation failed. Expected status code <201> but was <409>.
+11,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:45Z,653,
+12,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:34:51.543Z,1976,
+12,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:34:53.589Z,87,
+12,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:34:53.597Z,91,1 expectation failed. Expected status code <201> but was <409>.
+12,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:34:53.707Z,617,
+13,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:35:00.049Z,1911,1 expectation failed. Expected status code <201> but was <409>.
+13,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:35:01.988Z,1875,1 expectation failed. Expected status code <201> but was <409>.
+13,FlakyHoldTest.expiredHoldFreesTheSeat,3,PASS,2026-11-28T12:35:03.893Z,1956,
+13,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:35:05.899Z,60,
+13,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:05.903Z,56,1 expectation failed. Expected status code <201> but was <409>.
+13,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:05.977Z,630,
+14,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:35:12.395Z,1978,
+14,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:35:14.432Z,67,
+14,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:14.432Z,80,1 expectation failed. Expected status code <201> but was <409>.
+14,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:14.533Z,657,
+15,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:35:20.900Z,1948,
+15,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:35:22.899Z,59,
+15,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:22.904Z,66,1 expectation failed. Expected status code <201> but was <409>.
+15,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:22.988Z,667,
+16,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:35:29.318Z,1981,
+16,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:35:31.368Z,71,
+16,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:31.368Z,85,1 expectation failed. Expected status code <201> but was <409>.
+16,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:31.476Z,688,
+17,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:35:37.879Z,1976,
+17,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:35:39.915Z,113,1 expectation failed. Expected status code <201> but was <409>.
+17,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:35:40.075Z,79,
+17,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:39.915Z,503,1 expectation failed. Expected status code <201> but was <404>.
+17,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:40.436Z,350,
+18,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:35:46.505Z,1943,
+18,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:35:48.531Z,70,
+18,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:35:48.538Z,74,1 expectation failed. Expected status code <201> but was <409>.
+18,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:35:48.633Z,660,
+19,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:35:55.073Z,1920,1 expectation failed. Expected status code <201> but was <409>.
+19,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:35:57.019Z,1902,1 expectation failed. Expected status code <201> but was <409>.
+19,FlakyHoldTest.expiredHoldFreesTheSeat,3,FAIL,2026-11-28T12:35:58.939Z,1879,1 expectation failed. Expected status code <201> but was <409>.
+19,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:36:00.870Z,79,1 expectation failed. Expected status code <201> but was <409>.
+19,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:36:00.970Z,72,
+19,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:00.870Z,447,1 expectation failed. Expected status code <201> but was <404>.
+19,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:01.337Z,306,
+20,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:36:07.414Z,1962,
+20,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:36:09.430Z,84,1 expectation failed. Expected status code <201> but was <409>.
+20,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:36:09.540Z,88,
+20,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:09.430Z,434,1 expectation failed. Expected status code <201> but was <404>.
+20,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:09.884Z,323,
+21,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:36:15.797Z,1957,
+21,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:36:17.823Z,68,1 expectation failed. Expected status code <201> but was <409>.
+21,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:36:17.910Z,64,
+21,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:17.804Z,449,1 expectation failed. Expected status code <201> but was <404>.
+21,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:18.271Z,274,
+22,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:36:24.271Z,1974,
+22,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:36:26.310Z,59,
+22,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:26.316Z,66,1 expectation failed. Expected status code <201> but was <409>.
+22,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:26.400Z,618,
+23,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:36:32.860Z,1982,
+23,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:36:34.906Z,77,
+23,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:34.906Z,94,1 expectation failed. Expected status code <201> but was <409>.
+23,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:35.022Z,673,
+24,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:36:41.456Z,1966,
+24,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:36:43.481Z,81,1 expectation failed. Expected status code <201> but was <409>.
+24,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:36:43.585Z,73,
+24,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:43.476Z,458,1 expectation failed. Expected status code <201> but was <404>.
+24,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:43.961Z,283,
+25,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:36:50.029Z,1921,1 expectation failed. Expected status code <201> but was <409>.
+25,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:36:51.977Z,1895,1 expectation failed. Expected status code <201> but was <409>.
+25,FlakyHoldTest.expiredHoldFreesTheSeat,3,PASS,2026-11-28T12:36:53.889Z,1962,
+25,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:36:55.919Z,73,
+25,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:36:55.923Z,69,1 expectation failed. Expected status code <201> but was <409>.
+25,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:36:56.011Z,661,
+26,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:37:07.510Z,1957,
+26,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:37:09.532Z,94,1 expectation failed. Expected status code <201> but was <409>.
+26,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:37:09.648Z,73,
+26,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:09.527Z,450,1 expectation failed. Expected status code <201> but was <404>.
+26,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:09.995Z,280,
+27,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:37:15.971Z,1914,1 expectation failed. Expected status code <201> but was <409>.
+27,FlakyHoldTest.expiredHoldFreesTheSeat,2,PASS,2026-11-28T12:37:17.910Z,1966,
+27,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:37:19.942Z,72,1 expectation failed. Expected status code <201> but was <409>.
+27,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:37:20.035Z,58,
+27,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:19.942Z,444,1 expectation failed. Expected status code <201> but was <404>.
+27,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:20.406Z,287,
+28,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:37:26.466Z,1943,
+28,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:37:28.464Z,70,
+28,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:28.467Z,83,1 expectation failed. Expected status code <201> but was <409>.
+28,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:28.572Z,703,
+29,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:37:34.966Z,1918,1 expectation failed. Expected status code <201> but was <409>.
+29,FlakyHoldTest.expiredHoldFreesTheSeat,2,PASS,2026-11-28T12:37:36.911Z,1957,
+29,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:37:38.914Z,64,
+29,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:38.914Z,65,1 expectation failed. Expected status code <201> but was <409>.
+29,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:39.010Z,629,
+30,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:37:45.262Z,1978,
+30,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:37:47.292Z,89,
+30,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:47.300Z,94,1 expectation failed. Expected status code <201> but was <409>.
+30,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:47.414Z,647,
+31,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:37:53.831Z,1991,
+31,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:37:55.873Z,75,
+31,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:37:55.879Z,83,1 expectation failed. Expected status code <201> but was <409>.
+31,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:37:55.981Z,697,
+32,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:02.373Z,1981,
+32,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:04.417Z,77,
+32,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:04.417Z,90,1 expectation failed. Expected status code <201> but was <409>.
+32,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:04.529Z,674,
+33,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:38:10.989Z,1918,1 expectation failed. Expected status code <201> but was <409>.
+33,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:38:12.936Z,1899,1 expectation failed. Expected status code <201> but was <409>.
+33,FlakyHoldTest.expiredHoldFreesTheSeat,3,PASS,2026-11-28T12:38:14.854Z,1956,
+33,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:16.868Z,89,
+33,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:16.874Z,84,1 expectation failed. Expected status code <201> but was <409>.
+33,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:16.999Z,632,
+34,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:23.418Z,1964,
+34,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:25.446Z,74,
+34,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:25.447Z,85,1 expectation failed. Expected status code <201> but was <409>.
+34,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:25.550Z,651,
+35,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:31.871Z,1958,
+35,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:33.879Z,64,
+35,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:33.883Z,86,1 expectation failed. Expected status code <201> but was <409>.
+35,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:33.990Z,691,
+36,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:40.422Z,1962,
+36,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:42.449Z,76,
+36,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:42.449Z,87,1 expectation failed. Expected status code <201> but was <409>.
+36,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:42.556Z,614,
+37,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:48.851Z,1967,
+37,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:38:50.882Z,89,1 expectation failed. Expected status code <201> but was <409>.
+37,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:38:50.998Z,57,
+37,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:50.882Z,456,1 expectation failed. Expected status code <201> but was <404>.
+37,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:51.364Z,305,
+38,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:38:57.307Z,1964,
+38,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:38:59.327Z,68,
+38,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:38:59.327Z,86,1 expectation failed. Expected status code <201> but was <409>.
+38,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:38:59.463Z,705,
+39,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:05.909Z,1963,
+39,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:07.928Z,86,1 expectation failed. Expected status code <201> but was <409>.
+39,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:08.035Z,74,
+39,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:07.924Z,460,1 expectation failed. Expected status code <201> but was <404>.
+39,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:08.407Z,320,
+40,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:14.614Z,1961,
+40,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:16.648Z,61,1 expectation failed. Expected status code <201> but was <409>.
+40,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:16.737Z,71,
+40,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:16.643Z,466,1 expectation failed. Expected status code <201> but was <404>.
+40,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:17.134Z,300,
+41,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:23.268Z,1983,
+41,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:25.310Z,72,1 expectation failed. Expected status code <201> but was <409>.
+41,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:25.409Z,75,
+41,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:25.305Z,432,1 expectation failed. Expected status code <201> but was <404>.
+41,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:25.755Z,301,
+42,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:31.753Z,1969,
+42,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:33.788Z,89,1 expectation failed. Expected status code <201> but was <409>.
+42,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:33.924Z,80,
+42,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:33.788Z,530,1 expectation failed. Expected status code <201> but was <404>.
+42,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:34.338Z,310,
+43,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:40.399Z,1973,
+43,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:42.444Z,77,1 expectation failed. Expected status code <201> but was <409>.
+43,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:42.543Z,78,
+43,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:42.439Z,437,1 expectation failed. Expected status code <201> but was <404>.
+43,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:42.899Z,273,
+44,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:48.875Z,1968,
+44,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:39:50.949Z,80,
+44,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:50.949Z,97,1 expectation failed. Expected status code <201> but was <409>.
+44,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:51.071Z,621,
+45,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:39:57.485Z,1967,
+45,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:39:59.506Z,69,1 expectation failed. Expected status code <201> but was <409>.
+45,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:39:59.597Z,75,
+45,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:39:59.501Z,443,1 expectation failed. Expected status code <201> but was <404>.
+45,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:39:59.962Z,311,
+46,FlakyHoldTest.expiredHoldFreesTheSeat,1,FAIL,2026-11-28T12:40:06.076Z,1915,1 expectation failed. Expected status code <201> but was <409>.
+46,FlakyHoldTest.expiredHoldFreesTheSeat,2,FAIL,2026-11-28T12:40:08.018Z,1900,1 expectation failed. Expected status code <201> but was <409>.
+46,FlakyHoldTest.expiredHoldFreesTheSeat,3,PASS,2026-11-28T12:40:09.937Z,1931,
+46,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:40:11.912Z,81,
+46,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:40:11.936Z,57,1 expectation failed. Expected status code <201> but was <409>.
+46,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:40:12.011Z,627,
+47,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:40:18.339Z,1963,
+47,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:40:20.366Z,93,1 expectation failed. Expected status code <201> but was <409>.
+47,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:40:20.485Z,84,
+47,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:40:20.359Z,518,1 expectation failed. Expected status code <201> but was <404>.
+47,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:40:20.901Z,298,
+48,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:40:27.334Z,1961,
+48,SharedSeedTest.fanCanHoldASeat,1,PASS,2026-11-28T12:40:29.349Z,71,
+48,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:40:29.358Z,74,1 expectation failed. Expected status code <201> but was <409>.
+48,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:40:29.449Z,665,
+49,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:40:36.090Z,1981,
+49,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:40:38.133Z,88,1 expectation failed. Expected status code <201> but was <409>.
+49,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:40:38.244Z,78,
+49,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:40:38.126Z,455,1 expectation failed. Expected status code <201> but was <404>.
+49,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:40:38.601Z,290,
+50,FlakyHoldTest.expiredHoldFreesTheSeat,1,PASS,2026-11-28T12:40:44.687Z,1933,
+50,SharedSeedTest.fanCanHoldASeat,1,FAIL,2026-11-28T12:40:46.677Z,63,1 expectation failed. Expected status code <201> but was <409>.
+50,SharedSeedTest.fanCanHoldASeat,2,PASS,2026-11-28T12:40:46.785Z,57,
+50,SharedSeedTest.fanCanBuyASeat,1,FAIL,2026-11-28T12:40:46.672Z,464,1 expectation failed. Expected status code <201> but was <404>.
+50,SharedSeedTest.fanCanBuyASeat,2,PASS,2026-11-28T12:40:47.158Z,335,

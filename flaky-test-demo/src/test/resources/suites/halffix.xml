@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="halffix">
+    <listeners>
+        <listener class-name="dev.ticketrush.log.AttemptLog"/>
+    </listeners>
+    <test name="own-seat-still-resets" parallel="methods" thread-count="2">
+        <classes><class name="dev.ticketrush.halffix.OwnSeatStillResetsTest"/></classes>
+    </test>
+</suite>

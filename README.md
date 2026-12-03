@@ -14,6 +14,7 @@ The system under test is a concert-ticketing API: tickets go on sale at 10:00 an
 | [`retry-storm/`](retry-storm/) | The video 7 retry-storm harness: 100 fans with a retry-on-timeout client (Python, httpx) |
 | [`p95-percentiles/`](p95-percentiles/) | The video 8 percentile demo: four Locust workers log every request, then the average of their p95s is compared with the true pooled p95 (Python, Locust) |
 | [`idempotency-key/`](idempotency-key/) | The video 9 idempotency-key demo: the retry-storm fans with a key, then same key with another payload, same key at the same time, keys that never expire (Python, httpx) |
+| [`flaky-test-demo/`](flaky-test-demo/) | The video 10 flaky-test demo: 50 builds with retry-until-green vs. fixing the two causes (Java, TestNG, REST Assured) |
 | [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush |
 
 ```bash
@@ -32,6 +33,8 @@ Each video links to a git tag (`v01-locust`, `v02-...`) with the exact code show
 | The API Test Framework I'd Build From Scratch Today | [`v06-api-test-framework`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v06-api-test-framework) |
 | A Timeout Isn't a Failure. Your Retries Think It Is. | [`v07-retry-storm`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v07-retry-storm) |
 | What Your p95 Chart Isn't Telling You | [`v08-p95-percentiles`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v08-p95-percentiles) |
+| I Added an Idempotency Key. It Didn't Work. | [`v09-idempotency-key`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v09-idempotency-key) |
+| We Automated the Flaky Test Instead of Fixing It | [`v10-flaky-tests`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v10-flaky-tests) |
 
 Everything here is fictional: the concerts, venues and traffic numbers.
 

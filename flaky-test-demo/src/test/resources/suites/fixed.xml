@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="fixed">
+    <listeners>
+        <listener class-name="dev.ticketrush.log.AttemptLog"/>
+    </listeners>
+    <test name="hold">
+        <classes><class name="dev.ticketrush.fixed.PolledHoldTest"/></classes>
+    </test>
+    <test name="own-seat" parallel="methods" thread-count="2">
+        <classes><class name="dev.ticketrush.fixed.OwnSeatTest"/></classes>
+    </test>
+</suite>

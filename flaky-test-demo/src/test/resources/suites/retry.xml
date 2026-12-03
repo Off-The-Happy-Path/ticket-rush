@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="retry">
+    <listeners>
+        <listener class-name="dev.ticketrush.log.AttemptLog"/>
+        <listener class-name="dev.ticketrush.retry.RetryEverything"/>
+    </listeners>
+    <test name="hold">
+        <classes><class name="dev.ticketrush.flaky.FlakyHoldTest"/></classes>
+    </test>
+    <test name="shared-seat" parallel="methods" thread-count="2">
+        <classes><class name="dev.ticketrush.flaky.SharedSeedTest"/></classes>
+    </test>
+</suite>
