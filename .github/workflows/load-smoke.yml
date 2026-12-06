@@ -1,0 +1,64 @@
+name: Load smoke
+
+# A short, small Locust run on every pull request and every push to main.
+# The gate is about correctness (oversold seats, failure rate), not throughput.
+# The full 500-user run stays in load-test.yml (manual).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  load-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Flip to "true" on a throwaway branch to prove the gate goes red.
+      OVERSELL_BUG: "true"
+      ADMIN_ENABLED: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install (versions pinned in the requirements files)
+        run: |
+          pip install -r demo-api/requirements.txt
+          pip install -r load-tests/requirements.txt
+
+      - name: Runner specs
+        run: |
+          nproc
+          free -h
+
+      - name: Start the API and wait for /health
+        working-directory: demo-api
+        run: |
+          uvicorn app.main:app --port 8000 --log-level warning &
+          for i in $(seq 1 50); do
+            curl -fsS http://127.0.0.1:8000/health && break
+            sleep 0.5
+          done
+          curl -fsS http://127.0.0.1:8000/health
+
+      - name: Locust smoke (50 users, 60 s)
+        working-directory: load-tests
+        run: locust -f ticket_rush.py --headless -u 50 -r 10 --run-time 60s --csv results --host http://127.0.0.1:8000
+
+      # always(): when Locust already failed, this still prints the clear message.
+      - name: Gate (oversold seats first, then failure rate)
+        if: always()
+        working-directory: load-tests
+        run: python ci_gate.py results_stats.csv http://127.0.0.1:8000 5
+
+      - name: Upload Locust results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: locust-smoke-results
+          path: load-tests/results_*.csv
