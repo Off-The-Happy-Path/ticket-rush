@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     env:
       # Flip to "true" on a throwaway branch to prove the gate goes red.
-      OVERSELL_BUG: "false"
+      OVERSELL_BUG: "true"
       ADMIN_ENABLED: "true"
     steps:
       - uses: actions/checkout@v4
