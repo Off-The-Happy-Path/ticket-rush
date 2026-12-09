@@ -65,7 +65,7 @@ class ReservationRequest(BaseModel):
 
 
 class Reservation(BaseModel):
-    id: str
+    id: str = Field(serialization_alias="reservation_id")
     event_id: int
     seat_id: str
     customer_id: str
