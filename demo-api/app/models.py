@@ -71,6 +71,7 @@ class Reservation(BaseModel):
     customer_id: str
     status: ReservationStatus
     expires_at: datetime
+    hold_seconds: int = 300     # new, optional, backward compatible
 
 
 class OrderRequest(BaseModel):
