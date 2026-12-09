@@ -15,7 +15,8 @@ The system under test is a concert-ticketing API: tickets go on sale at 10:00 an
 | [`p95-percentiles/`](p95-percentiles/) | The video 8 percentile demo: four Locust workers log every request, then the average of their p95s is compared with the true pooled p95 (Python, Locust) |
 | [`idempotency-key/`](idempotency-key/) | The video 9 idempotency-key demo: the retry-storm fans with a key, then same key with another payload, same key at the same time, keys that never expire (Python, httpx) |
 | [`flaky-test-demo/`](flaky-test-demo/) | The video 10 flaky-test demo: 50 builds with retry-until-green vs. fixing the two causes (Java, TestNG, REST Assured) |
-| [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush |
+| [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush, plus the video 11 CI gate (`ci_gate.py`) and local runner (`smoke_local.py`) |
+| [`.github/workflows/`](.github/workflows/) | The video 11 load smoke on every pull request: starts the API, runs Locust headless, fails on oversold seats (GitHub Actions) |
 
 ```bash
 git clone https://github.com/Off-The-Happy-Path/ticket-rush.git
@@ -35,6 +36,7 @@ Each video links to a git tag (`v01-locust`, `v02-...`) with the exact code show
 | What Your p95 Chart Isn't Telling You | [`v08-p95-percentiles`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v08-p95-percentiles) |
 | I Added an Idempotency Key. It Didn't Work. | [`v09-idempotency-key`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v09-idempotency-key) |
 | We Automated the Flaky Test Instead of Fixing It | [`v10-flaky-tests`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v10-flaky-tests) |
+| Load Tests That Run on Every PR (and Why Ours Didn't) | [`v11-ci-load-smoke`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v11-ci-load-smoke) |
 
 Everything here is fictional: the concerts, venues and traffic numbers.
 
