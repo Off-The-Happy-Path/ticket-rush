@@ -36,10 +36,10 @@ async def _check_and_hold(request: ReservationRequest) -> Reservation:
         seat_id=seat.seat_id,
         customer_id=request.customer_id,
         status=ReservationStatus.ACTIVE,
-        expires_at=now() + timedelta(seconds=settings.hold_seconds),
+        hold_expires_at=now() + timedelta(seconds=settings.hold_seconds),
     )
     seat.status = SeatStatus.HELD
-    seat.held_until = reservation.expires_at
+    seat.held_until = reservation.hold_expires_at
     await store.save_seat(seat)
     await store.save_reservation(reservation)
     return reservation
@@ -54,7 +54,7 @@ async def place_order(request: OrderRequest) -> Order:
     async with store.seat_lock(reservation.event_id, reservation.seat_id):
         if reservation.status == ReservationStatus.ORDERED:
             raise AppError(409, "reservation_already_ordered", f"Reservation {reservation.id} is already paid")
-        if now() >= reservation.expires_at:
+        if now() >= reservation.hold_expires_at:
             raise AppError(410, "reservation_expired", f"Reservation {reservation.id} expired")
 
         event = await get_event_or_404(reservation.event_id)

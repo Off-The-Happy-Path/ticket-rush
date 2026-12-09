@@ -70,7 +70,7 @@ class Reservation(BaseModel):
     seat_id: str
     customer_id: str
     status: ReservationStatus
-    expires_at: datetime
+    hold_expires_at: datetime
 
 
 class OrderRequest(BaseModel):
