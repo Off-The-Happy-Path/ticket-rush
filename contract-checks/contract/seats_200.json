@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GET /events/{id}/seats -> 200",
+  "type": "object",
+  "required": ["event_id", "seats"],
+  "properties": {
+    "event_id": {"type": "integer"},
+    "seats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["seat_id", "row", "number", "status"],
+        "properties": {
+          "seat_id": {"type": "string", "minLength": 1},
+          "row": {"type": "string"},
+          "number": {"type": "integer"},
+          "status": {"enum": ["available", "held", "sold"]}
+        }
+      }
+    }
+  }
+}
