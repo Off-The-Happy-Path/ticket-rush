@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from app.config import settings
 from app.faults import DropResponseAfterCommit
 from app.errors import AppError, app_error_handler
+from app.ratelimit import RateLimit
 from app.routes import admin, events, health, orders, reservations
 from app.seed import load_seed
 
@@ -22,6 +23,7 @@ def create_app() -> FastAPI:
 
     if settings.drop_response_after_commit_pct > 0:
         app.add_middleware(DropResponseAfterCommit)
+    app.add_middleware(RateLimit)          # limits only when RATE_LIMIT=on; always counts
 
     app.include_router(events.router)
     app.include_router(reservations.router)

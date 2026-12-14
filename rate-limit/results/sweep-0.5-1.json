@@ -1,0 +1,56 @@
+{
+ "cell": "sweep-0.5",
+ "rep": 1,
+ "settings": {
+  "limit": "on",
+  "rps": 0.5,
+  "burst": 5,
+  "key": "ip",
+  "fans": 480,
+  "shared": 20,
+  "bot": 20,
+  "botkeys": 1,
+  "retry": "honour"
+ },
+ "fair": {
+  "fans": 480,
+  "tickets": 120,
+  "fans_with_429": 475,
+  "fans_with_429_and_no_ticket": 360,
+  "requests": 24323,
+  "responses_429": 5609,
+  "errors_5xx_or_no_response": 0,
+  "p95_ms_after_open": 78,
+  "p50_ms_after_open": 6,
+  "p95_post_reservations_ms": 112,
+  "median_ticket_after_s": 11.3
+ },
+ "shared": {
+  "fans": 20,
+  "tickets": 0,
+  "fans_with_429": 20,
+  "fans_with_429_and_no_ticket": 20,
+  "requests": 443,
+  "responses_429": 378,
+  "errors_5xx_or_no_response": 0,
+  "p95_ms_after_open": 32,
+  "p50_ms_after_open": 6,
+  "p95_post_reservations_ms": 35,
+  "median_ticket_after_s": null
+ },
+ "bot": {
+  "requests": 7497,
+  "got_429": 7413,
+  "tickets": 0,
+  "errors": 0
+ },
+ "server": {
+  "requests": 32263,
+  "reservation_posts": 22763,
+  "rejected_429": 13420,
+  "reservation_posts_handled": 9343,
+  "server_cpu_s": 20.31
+ },
+ "seats_sold": 120,
+ "duplicate_sales": 0
+}

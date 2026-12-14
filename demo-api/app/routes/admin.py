@@ -8,6 +8,7 @@ from app.models import EventReport, OversoldSeat, Report, ResetRequest, ResetRes
 from app.clock import now
 from app.faults import fault_log
 from app.idempotency import idem_store
+from app.ratelimit import buckets, counters
 from app.seed import load_seed
 from app.storage import store
 
@@ -20,6 +21,8 @@ async def reset(request: ResetRequest | None = None) -> ResetResult:
     events, seats = await load_seed(opens_in)
     fault_log.reset()
     idem_store.reset()
+    buckets.buckets.clear()
+    counters.reset()
     return ResetResult(events=len(events), seats=len(seats), sale_opens_at=events[0].on_sale_at)
 
 
@@ -73,6 +76,11 @@ async def report() -> Report:
         responses_dropped_after_commit=len(fault_log.dropped),
         dropped_responses=list(fault_log.dropped),
     )
+
+
+@router.get("/limiter")
+async def limiter_counters() -> dict:
+    return counters.snapshot()
 
 
 @router.post("/freeze")

@@ -20,6 +20,10 @@ class Settings:
     idemp_no_lock: bool       # True = idempotency keys: look up, do the work, then store (no atomic claim)
     idemp_no_fingerprint: bool  # True = a reused key replays the first answer even if the request differs
     idemp_ttl_seconds: int    # how long a stored key lives; 0 = never expires
+    rate_limit: bool          # True = token bucket in front of POST /reservations
+    rate_limit_rps: float     # tokens added per second, per client
+    rate_limit_burst: int     # bucket size
+    rate_limit_key: str       # "ip" or "api_key" (X-Api-Key header)
 
 
 def load_settings() -> Settings:
@@ -35,6 +39,10 @@ def load_settings() -> Settings:
         idemp_no_lock=_flag("IDEMP_NO_LOCK"),
         idemp_no_fingerprint=_flag("IDEMP_NO_FINGERPRINT"),
         idemp_ttl_seconds=max(0, int(os.getenv("IDEMP_TTL_SECONDS", "0"))),
+        rate_limit=os.getenv("RATE_LIMIT", "off").lower() in ("on", "1", "true", "yes"),
+        rate_limit_rps=float(os.getenv("RATE_LIMIT_RPS", "2")),
+        rate_limit_burst=int(os.getenv("RATE_LIMIT_BURST", "5")),
+        rate_limit_key=os.getenv("RATE_LIMIT_KEY", "ip"),
     )
 
 
