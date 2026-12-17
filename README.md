@@ -16,6 +16,7 @@ The system under test is a concert-ticketing API: tickets go on sale at 10:00 an
 | [`idempotency-key/`](idempotency-key/) | The video 9 idempotency-key demo: the retry-storm fans with a key, then same key with another payload, same key at the same time, keys that never expire (Python, httpx) |
 | [`flaky-test-demo/`](flaky-test-demo/) | The video 10 flaky-test demo: 50 builds with retry-until-green vs. fixing the two causes (Java, TestNG, REST Assured) |
 | [`contract-checks/`](contract-checks/) | The video 12 contract checks: frozen JSON Schemas against the live API, compared with the functional suite and the Locust load test on the same breaks (Python, jsonschema) |
+| [`rate-limit/`](rate-limit/) | The video 13 rate-limit experiment: a token bucket on `POST /reservations` (off by default), fans vs. a bot, shared IP vs. API key (Python, httpx, Locust) |
 | [`load-tests/`](load-tests/) | Locust load tests: normal traffic and the ticket rush, plus the video 11 CI gate (`ci_gate.py`) and local runner (`smoke_local.py`) |
 | [`.github/workflows/`](.github/workflows/) | The video 11 load smoke on every pull request: starts the API, runs Locust headless, fails on oversold seats (GitHub Actions) |
 
@@ -39,6 +40,7 @@ Each video links to a git tag (`v01-locust`, `v02-...`) with the exact code show
 | We Automated the Flaky Test Instead of Fixing It | [`v10-flaky-tests`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v10-flaky-tests) |
 | Load Tests That Run on Every PR (and Why Ours Didn't) | [`v11-ci-load-smoke`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v11-ci-load-smoke) |
 | We Broke Our API Twice. Which Test Noticed? | [`v12-contract-checks`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v12-contract-checks) |
+| We Added Rate Limiting. Who Got Turned Away? | [`v13-rate-limit`](https://github.com/Off-The-Happy-Path/ticket-rush/tree/v13-rate-limit) |
 
 Everything here is fictional: the concerts, venues and traffic numbers.
 
